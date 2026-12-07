@@ -1,17 +1,67 @@
 {
- "updatedAt": "2026-12-07T01:07:53.567441+00:00",
- "lastRunFound": 2,
+ "updatedAt": "2026-12-07T02:25:38.524061+00:00",
+ "lastRunFound": 8,
  "deals": [
   {
-   "id": "sh-notre-shop.com-14986134847599",
-   "title": "Portal Borders Cargo Belt in Black Beauty",
+   "id": "sh-notre-shop.com-15015883538543",
+   "title": "District Vision 5\" Training Short in Dark Taupe",
+   "brand": "District Vision",
+   "store": "Notre",
+   "url": "https://notre-shop.com/products/5-training-short-in-dark-taupe",
+   "post": "https://notre-shop.com/products/5-training-short-in-dark-taupe",
+   "img": "https://cdn.shopify.com/s/files/1/0624/0605/files/NOTRE-CHICAGO-DistrictVision-5_TrainingShortinDarkTaupe-DV0103-A-DKTAUPE-204006.jpg?v=1780066148&width=480",
+   "price": 78.5,
+   "was": 150.0,
+   "pct": 48,
+   "tier": "good",
+   "cat": "menswear",
+   "priority": true,
+   "source": "Notre",
+   "sizes": [
+    "S",
+    "M"
+   ],
+   "returns": "14-28 days (not final sale)",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
+   "foundAt": "2026-12-07T02:25:38.524061+00:00",
+   "postedAt": "2026-12-07T02:25:38.524061+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-notre-shop.com-15015883473007",
+   "title": "District Vision 5\" Training Short in Black",
+   "brand": "District Vision",
+   "store": "Notre",
+   "url": "https://notre-shop.com/products/5-training-short-in-black",
+   "post": "https://notre-shop.com/products/5-training-short-in-black",
+   "img": "https://cdn.shopify.com/s/files/1/0624/0605/files/NOTRE-CHICAGO-DistrictVision-5_TrainingShortinBlack-DV0103-A-BLACK-204022.jpg?v=1780066135&width=480",
+   "price": 78.5,
+   "was": 150.0,
+   "pct": 48,
+   "tier": "good",
+   "cat": "menswear",
+   "priority": true,
+   "source": "Notre",
+   "sizes": [
+    "S",
+    "M"
+   ],
+   "returns": "14-28 days (not final sale)",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
+   "foundAt": "2026-12-07T02:25:38.524061+00:00",
+   "postedAt": "2026-12-07T02:25:38.524061+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-notre-shop.com-14986138943599",
+   "title": "Portal Lateral Peak LS T-Shirt in Black Beauty",
    "brand": "Portal",
    "store": "Notre",
-   "url": "https://notre-shop.com/products/borders-cargo-belt-in-black-beauty",
-   "post": "https://notre-shop.com/products/borders-cargo-belt-in-black-beauty",
-   "img": "https://cdn.shopify.com/s/files/1/0624/0605/files/NOTRE-CHICAGO-Portal-BordersCargoBeltinBlackBeauty-PORTAL-1014-203225.jpg?v=1778713157&width=480",
-   "price": 131.0,
-   "was": 190.0,
+   "url": "https://notre-shop.com/products/lateral-peak-ls-t-shirt-in-black-beauty",
+   "post": "https://notre-shop.com/products/lateral-peak-ls-t-shirt-in-black-beauty",
+   "img": "https://cdn.shopify.com/s/files/1/0624/0605/files/NOTRE-CHICAGO-Portal-LateralPeakLST-ShirtinBlackBeauty-PORTAL-1007-203330.jpg?v=1778713285&width=480",
+   "price": 79.5,
+   "was": 115.0,
    "pct": 31,
    "tier": "good",
    "cat": "menswear",
@@ -22,9 +72,34 @@
     "M"
    ],
    "returns": "14-28 days (not final sale)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
-   "foundAt": "2026-12-07T01:07:53.567441+00:00",
-   "postedAt": "2026-12-07T01:07:53.567441+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
+   "foundAt": "2026-12-07T02:25:38.524061+00:00",
+   "postedAt": "2026-12-07T02:25:38.524061+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-notre-shop.com-14986134847599",
+   "title": "Portal Borders Cargo Belt in Black Beauty",
+   "brand": "Portal",
+   "store": "Notre",
+   "url": "https://notre-shop.com/products/borders-cargo-belt-in-black-beauty",
+   "post": "https://notre-shop.com/products/borders-cargo-belt-in-black-beauty",
+   "img": "https://cdn.shopify.com/s/files/1/0624/0605/files/NOTRE-CHICAGO-Portal-BordersCargoBeltinBlackBeauty-PORTAL-1014-203225.jpg?v=1778713157&width=480",
+   "price": 89.5,
+   "was": 130.0,
+   "pct": 31,
+   "tier": "good",
+   "cat": "menswear",
+   "priority": true,
+   "source": "Notre",
+   "sizes": [
+    "S",
+    "M"
+   ],
+   "returns": "14-28 days (not final sale)",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
+   "foundAt": "2026-12-07T02:25:38.524061+00:00",
+   "postedAt": "2026-12-07T02:25:38.524061+00:00",
    "fromCatalog": true
   },
   {
@@ -35,8 +110,8 @@
    "url": "https://notre-shop.com/products/borders-cargo-belt-in-peyote",
    "post": "https://notre-shop.com/products/borders-cargo-belt-in-peyote",
    "img": "https://cdn.shopify.com/s/files/1/0624/0605/files/NOTRE-CHICAGO-Portal-BordersCargoBeltinPeyote-PORTAL-1015-203228.jpg?v=1778713211&width=480",
-   "price": 131.0,
-   "was": 190.0,
+   "price": 89.5,
+   "was": 130.0,
    "pct": 31,
    "tier": "good",
    "cat": "menswear",
@@ -47,9 +122,81 @@
     "M"
    ],
    "returns": "14-28 days (not final sale)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
-   "foundAt": "2026-12-07T01:07:53.567441+00:00",
-   "postedAt": "2026-12-07T01:07:53.567441+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
+   "foundAt": "2026-12-07T02:25:38.524061+00:00",
+   "postedAt": "2026-12-07T02:25:38.524061+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-notre-shop.com-14936998969455",
+   "title": "Kleman Padrini Moc Toe Shoe in Black/Beige",
+   "brand": "Kleman",
+   "store": "Notre",
+   "url": "https://notre-shop.com/products/padrini-moc-toe-shoe-in-black-beige",
+   "post": "https://notre-shop.com/products/padrini-moc-toe-shoe-in-black-beige",
+   "img": "https://cdn.shopify.com/s/files/1/0624/0605/files/NOTRE-CHICAGO-Kleman-PadriniMocToeShoeinBlack-Beige-B00005A-4JA-200966.jpg?v=1774548822&width=480",
+   "price": 198.5,
+   "was": 288.0,
+   "pct": 31,
+   "tier": "good",
+   "cat": "shoes",
+   "priority": true,
+   "source": "Notre",
+   "sizes": [
+    "44"
+   ],
+   "returns": "14-28 days (not final sale)",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
+   "foundAt": "2026-12-07T02:25:38.524061+00:00",
+   "postedAt": "2026-12-07T02:25:38.524061+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-notre-shop.com-7897413877871",
+   "title": "Kleman Padror Moc Toe Shoe in Noir",
+   "brand": "Kleman",
+   "store": "Notre",
+   "url": "https://notre-shop.com/products/padror-moc-toe-shoe-in-noir",
+   "post": "https://notre-shop.com/products/padror-moc-toe-shoe-in-noir",
+   "img": "https://cdn.shopify.com/s/files/1/0624/0605/files/NOTRE-CHICAGO-Kleman-PadrorMocToeshoeinNoir-ZA72102-190303.jpg?v=1759927357&width=480",
+   "price": 198.5,
+   "was": 288.0,
+   "pct": 31,
+   "tier": "good",
+   "cat": "shoes",
+   "priority": true,
+   "source": "Notre",
+   "sizes": [
+    "44"
+   ],
+   "returns": "14-28 days (not final sale)",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
+   "foundAt": "2026-12-07T02:25:38.524061+00:00",
+   "postedAt": "2026-12-07T02:25:38.524061+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-notre-shop.com-7788099829871",
+   "title": "032C 111 Bowling Shirt in Black",
+   "brand": "032C",
+   "store": "Notre",
+   "url": "https://notre-shop.com/products/111-bowling-shirt-in-black",
+   "post": "https://notre-shop.com/products/111-bowling-shirt-in-black",
+   "img": "https://cdn.shopify.com/s/files/1/0624/0605/files/NOTRE-CHICAGO-032C-111BowlingShirtinBlack-S25-URW-1302-000-M-184083.jpg?v=1747756120&width=480",
+   "price": 78.0,
+   "was": 360.0,
+   "pct": 78,
+   "tier": "fire",
+   "cat": "menswear",
+   "priority": true,
+   "source": "Notre",
+   "sizes": [
+    "M"
+   ],
+   "returns": "14-28 days (not final sale)",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
+   "foundAt": "2026-12-07T02:25:38.524061+00:00",
+   "postedAt": "2026-12-07T02:25:38.524061+00:00",
    "fromCatalog": true
   },
   {
@@ -69,7 +216,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T23:11:11.681282+00:00",
    "postedAt": "2026-12-06T23:11:11.681282+00:00",
    "fromCatalog": true
@@ -94,7 +241,7 @@
     "2"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -119,7 +266,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -143,7 +290,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -168,7 +315,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -193,7 +340,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -218,7 +365,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -243,7 +390,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -268,7 +415,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -292,7 +439,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -317,7 +464,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -342,7 +489,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -367,7 +514,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -392,7 +539,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -417,7 +564,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -441,7 +588,7 @@
     "S"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -465,7 +612,7 @@
     "S"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -489,7 +636,7 @@
     "S"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -514,7 +661,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -539,7 +686,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -563,7 +710,7 @@
     "S"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -587,7 +734,7 @@
     "S"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -612,7 +759,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -636,7 +783,7 @@
     "2"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -660,7 +807,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -684,7 +831,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -708,7 +855,7 @@
     "S"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -732,7 +879,7 @@
     "IT 44"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -756,7 +903,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -781,7 +928,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -806,7 +953,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -831,7 +978,7 @@
     "2"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -856,7 +1003,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -881,7 +1028,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -905,7 +1052,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -929,7 +1076,7 @@
     "IT 44"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -953,7 +1100,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -978,7 +1125,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -1002,7 +1149,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -1026,7 +1173,7 @@
     "S"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -1050,7 +1197,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -1075,7 +1222,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -1100,7 +1247,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -1125,7 +1272,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -1150,7 +1297,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -1174,7 +1321,7 @@
     "S"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -1199,7 +1346,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -1224,7 +1371,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T22:21:04.849605+00:00",
    "postedAt": "2026-12-06T22:21:04.849605+00:00",
    "fromCatalog": true
@@ -1248,7 +1395,7 @@
     "S"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T21:26:35.671764+00:00",
    "postedAt": "2026-12-06T21:26:35.671764+00:00",
    "fromCatalog": true
@@ -1273,7 +1420,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T21:26:35.671764+00:00",
    "postedAt": "2026-12-06T21:26:35.671764+00:00",
    "fromCatalog": true
@@ -1297,7 +1444,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T21:26:35.671764+00:00",
    "postedAt": "2026-12-06T21:26:35.671764+00:00",
    "fromCatalog": true
@@ -1321,7 +1468,7 @@
     "S"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T21:26:35.671764+00:00",
    "postedAt": "2026-12-06T21:26:35.671764+00:00",
    "fromCatalog": true
@@ -1346,7 +1493,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T21:26:35.671764+00:00",
    "postedAt": "2026-12-06T21:26:35.671764+00:00",
    "fromCatalog": true
@@ -1371,7 +1518,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T21:26:35.671764+00:00",
    "postedAt": "2026-12-06T21:26:35.671764+00:00",
    "fromCatalog": true
@@ -1393,7 +1540,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T17:09:39.213339+00:00",
    "postedAt": "2026-12-06T17:09:39.213339+00:00",
    "fromCatalog": true
@@ -1415,7 +1562,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T08:02:07.458169+00:00",
    "postedAt": "2026-12-06T08:02:07.458169+00:00",
    "fromCatalog": true
@@ -1439,7 +1586,7 @@
     "IT 44"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T04:51:48.781835+00:00",
    "postedAt": "2026-12-06T04:51:48.781835+00:00",
    "fromCatalog": true
@@ -1461,7 +1608,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T04:51:48.781835+00:00",
    "postedAt": "2026-12-06T04:51:48.781835+00:00",
    "fromCatalog": true
@@ -1486,7 +1633,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T03:49:55.273704+00:00",
    "postedAt": "2026-12-06T03:49:55.273704+00:00",
    "fromCatalog": true
@@ -1511,7 +1658,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T03:49:55.273704+00:00",
    "postedAt": "2026-12-06T03:49:55.273704+00:00",
    "fromCatalog": true
@@ -1536,7 +1683,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T03:49:55.273704+00:00",
    "postedAt": "2026-12-06T03:49:55.273704+00:00",
    "fromCatalog": true
@@ -1560,7 +1707,7 @@
     "S"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T03:49:55.273704+00:00",
    "postedAt": "2026-12-06T03:49:55.273704+00:00",
    "fromCatalog": true
@@ -1584,7 +1731,7 @@
     "S"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T03:49:55.273704+00:00",
    "postedAt": "2026-12-06T03:49:55.273704+00:00",
    "fromCatalog": true
@@ -1608,7 +1755,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T03:49:55.273704+00:00",
    "postedAt": "2026-12-06T03:49:55.273704+00:00",
    "fromCatalog": true
@@ -1630,7 +1777,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-06T01:58:43.696164+00:00",
    "postedAt": "2026-12-06T01:58:43.696164+00:00",
    "fromCatalog": true
@@ -1652,7 +1799,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T16:22:02.874054+00:00",
    "postedAt": "2026-12-05T16:22:02.874054+00:00",
    "fromCatalog": true
@@ -1674,7 +1821,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T16:22:02.874054+00:00",
    "postedAt": "2026-12-05T16:22:02.874054+00:00",
    "fromCatalog": true
@@ -1696,7 +1843,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T16:22:02.874054+00:00",
    "postedAt": "2026-12-05T16:22:02.874054+00:00",
    "fromCatalog": true
@@ -1718,7 +1865,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T16:22:02.874054+00:00",
    "postedAt": "2026-12-05T16:22:02.874054+00:00",
    "fromCatalog": true
@@ -1740,7 +1887,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T16:22:02.874054+00:00",
    "postedAt": "2026-12-05T16:22:02.874054+00:00",
    "fromCatalog": true
@@ -1762,7 +1909,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T16:22:02.874054+00:00",
    "postedAt": "2026-12-05T16:22:02.874054+00:00",
    "fromCatalog": true
@@ -1784,7 +1931,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T16:22:02.874054+00:00",
    "postedAt": "2026-12-05T16:22:02.874054+00:00",
    "fromCatalog": true
@@ -1806,7 +1953,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T16:22:02.874054+00:00",
    "postedAt": "2026-12-05T16:22:02.874054+00:00",
    "fromCatalog": true
@@ -1828,7 +1975,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T07:59:41.326780+00:00",
    "postedAt": "2026-12-05T07:59:41.326780+00:00",
    "fromCatalog": true
@@ -1850,7 +1997,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T07:59:41.326780+00:00",
    "postedAt": "2026-12-05T07:59:41.326780+00:00",
    "fromCatalog": true
@@ -1872,7 +2019,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T07:59:41.326780+00:00",
    "postedAt": "2026-12-05T07:59:41.326780+00:00",
    "fromCatalog": true
@@ -1896,7 +2043,7 @@
     "S"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T02:39:22.539947+00:00",
    "postedAt": "2026-12-05T02:39:22.539947+00:00",
    "fromCatalog": true
@@ -1921,7 +2068,7 @@
     "2"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T02:39:22.539947+00:00",
    "postedAt": "2026-12-05T02:39:22.539947+00:00",
    "fromCatalog": true
@@ -1945,7 +2092,7 @@
     "2"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T02:39:22.539947+00:00",
    "postedAt": "2026-12-05T02:39:22.539947+00:00",
    "fromCatalog": true
@@ -1970,7 +2117,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T02:39:22.539947+00:00",
    "postedAt": "2026-12-05T02:39:22.539947+00:00",
    "fromCatalog": true
@@ -1995,7 +2142,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T02:39:22.539947+00:00",
    "postedAt": "2026-12-05T02:39:22.539947+00:00",
    "fromCatalog": true
@@ -2019,7 +2166,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T02:39:22.539947+00:00",
    "postedAt": "2026-12-05T02:39:22.539947+00:00",
    "fromCatalog": true
@@ -2043,7 +2190,7 @@
     "S"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T02:39:22.539947+00:00",
    "postedAt": "2026-12-05T02:39:22.539947+00:00",
    "fromCatalog": true
@@ -2068,7 +2215,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T02:39:22.539947+00:00",
    "postedAt": "2026-12-05T02:39:22.539947+00:00",
    "fromCatalog": true
@@ -2092,7 +2239,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T02:39:22.539947+00:00",
    "postedAt": "2026-12-05T02:39:22.539947+00:00",
    "fromCatalog": true
@@ -2117,7 +2264,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T02:39:22.539947+00:00",
    "postedAt": "2026-12-05T02:39:22.539947+00:00",
    "fromCatalog": true
@@ -2142,7 +2289,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T02:39:22.539947+00:00",
    "postedAt": "2026-12-05T02:39:22.539947+00:00",
    "fromCatalog": true
@@ -2166,7 +2313,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T02:39:22.539947+00:00",
    "postedAt": "2026-12-05T02:39:22.539947+00:00",
    "fromCatalog": true
@@ -2190,7 +2337,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T02:39:22.539947+00:00",
    "postedAt": "2026-12-05T02:39:22.539947+00:00",
    "fromCatalog": true
@@ -2214,7 +2361,7 @@
     "S"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T02:39:22.539947+00:00",
    "postedAt": "2026-12-05T02:39:22.539947+00:00",
    "fromCatalog": true
@@ -2239,7 +2386,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T02:39:22.539947+00:00",
    "postedAt": "2026-12-05T02:39:22.539947+00:00",
    "fromCatalog": true
@@ -2264,7 +2411,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T02:39:22.539947+00:00",
    "postedAt": "2026-12-05T02:39:22.539947+00:00",
    "fromCatalog": true
@@ -2289,7 +2436,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T02:39:22.539947+00:00",
    "postedAt": "2026-12-05T02:39:22.539947+00:00",
    "fromCatalog": true
@@ -2313,7 +2460,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T02:39:22.539947+00:00",
    "postedAt": "2026-12-05T02:39:22.539947+00:00",
    "fromCatalog": true
@@ -2337,7 +2484,7 @@
     "S"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T02:39:22.539947+00:00",
    "postedAt": "2026-12-05T02:39:22.539947+00:00",
    "fromCatalog": true
@@ -2362,7 +2509,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T02:39:22.539947+00:00",
    "postedAt": "2026-12-05T02:39:22.539947+00:00",
    "fromCatalog": true
@@ -2387,7 +2534,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T02:39:22.539947+00:00",
    "postedAt": "2026-12-05T02:39:22.539947+00:00",
    "fromCatalog": true
@@ -2412,7 +2559,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T02:39:22.539947+00:00",
    "postedAt": "2026-12-05T02:39:22.539947+00:00",
    "fromCatalog": true
@@ -2436,7 +2583,7 @@
     "S"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T02:39:22.539947+00:00",
    "postedAt": "2026-12-05T02:39:22.539947+00:00",
    "fromCatalog": true
@@ -2460,7 +2607,7 @@
     "S"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T02:39:22.539947+00:00",
    "postedAt": "2026-12-05T02:39:22.539947+00:00",
    "fromCatalog": true
@@ -2485,7 +2632,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T02:39:22.539947+00:00",
    "postedAt": "2026-12-05T02:39:22.539947+00:00",
    "fromCatalog": true
@@ -2510,7 +2657,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T02:39:22.539947+00:00",
    "postedAt": "2026-12-05T02:39:22.539947+00:00",
    "fromCatalog": true
@@ -2535,7 +2682,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T02:39:22.539947+00:00",
    "postedAt": "2026-12-05T02:39:22.539947+00:00",
    "fromCatalog": true
@@ -2559,7 +2706,7 @@
     "2"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T02:39:22.539947+00:00",
    "postedAt": "2026-12-05T02:39:22.539947+00:00",
    "fromCatalog": true
@@ -2584,7 +2731,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T02:39:22.539947+00:00",
    "postedAt": "2026-12-05T02:39:22.539947+00:00",
    "fromCatalog": true
@@ -2609,7 +2756,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T02:39:22.539947+00:00",
    "postedAt": "2026-12-05T02:39:22.539947+00:00",
    "fromCatalog": true
@@ -2633,7 +2780,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T02:39:22.539947+00:00",
    "postedAt": "2026-12-05T02:39:22.539947+00:00",
    "fromCatalog": true
@@ -2658,7 +2805,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T02:39:22.539947+00:00",
    "postedAt": "2026-12-05T02:39:22.539947+00:00",
    "fromCatalog": true
@@ -2682,7 +2829,7 @@
     "S"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-05T01:21:40.318864+00:00",
    "postedAt": "2026-12-05T01:21:40.318864+00:00",
    "fromCatalog": true
@@ -2704,7 +2851,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-04T23:58:52.495591+00:00",
    "postedAt": "2026-12-04T23:58:52.495591+00:00",
    "fromCatalog": true
@@ -2729,7 +2876,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-04T23:03:40.596598+00:00",
    "postedAt": "2026-12-04T23:03:40.596598+00:00",
    "fromCatalog": true
@@ -2754,7 +2901,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-04T23:03:40.596598+00:00",
    "postedAt": "2026-12-04T23:03:40.596598+00:00",
    "fromCatalog": true
@@ -2779,7 +2926,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-04T22:08:21.347484+00:00",
    "postedAt": "2026-12-04T22:08:21.347484+00:00",
    "fromCatalog": true
@@ -2801,7 +2948,7 @@
    "source": "JLab",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-04T20:15:42.469593+00:00",
    "postedAt": "2026-12-04T20:15:42.469593+00:00",
    "fromCatalog": true
@@ -2823,7 +2970,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-04T20:15:42.469593+00:00",
    "postedAt": "2026-12-04T20:15:42.469593+00:00",
    "fromCatalog": true
@@ -2845,7 +2992,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-04T16:59:49.599048+00:00",
    "postedAt": "2026-12-04T16:59:49.599048+00:00",
    "fromCatalog": true
@@ -2869,7 +3016,7 @@
     "IT 44"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-04T07:56:08.351799+00:00",
    "postedAt": "2026-12-04T07:56:08.351799+00:00",
    "fromCatalog": true
@@ -2893,7 +3040,7 @@
     "IT 44"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-04T07:56:08.351799+00:00",
    "postedAt": "2026-12-04T07:56:08.351799+00:00",
    "fromCatalog": true
@@ -2917,7 +3064,7 @@
     "US 11"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-04T07:56:08.351799+00:00",
    "postedAt": "2026-12-04T07:56:08.351799+00:00",
    "fromCatalog": true
@@ -2941,7 +3088,7 @@
     "IT 44"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-04T07:56:08.351799+00:00",
    "postedAt": "2026-12-04T07:56:08.351799+00:00",
    "fromCatalog": true
@@ -2965,7 +3112,7 @@
     "IT 44"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-04T07:56:08.351799+00:00",
    "postedAt": "2026-12-04T07:56:08.351799+00:00",
    "fromCatalog": true
@@ -2989,7 +3136,7 @@
     "US 11"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-04T07:56:08.351799+00:00",
    "postedAt": "2026-12-04T07:56:08.351799+00:00",
    "fromCatalog": true
@@ -3011,7 +3158,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-04T00:16:14.527801+00:00",
    "postedAt": "2026-12-04T00:16:14.527801+00:00",
    "fromCatalog": true
@@ -3036,7 +3183,7 @@
     "2"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T22:24:51.353855+00:00",
    "postedAt": "2026-12-03T22:24:51.353855+00:00",
    "fromCatalog": true
@@ -3061,7 +3208,7 @@
     "IT 40"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T22:24:51.353855+00:00",
    "postedAt": "2026-12-03T22:24:51.353855+00:00",
    "fromCatalog": true
@@ -3086,7 +3233,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T22:24:51.353855+00:00",
    "postedAt": "2026-12-03T22:24:51.353855+00:00",
    "fromCatalog": true
@@ -3110,7 +3257,7 @@
     "S"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T22:24:51.353855+00:00",
    "postedAt": "2026-12-03T22:24:51.353855+00:00",
    "fromCatalog": true
@@ -3135,7 +3282,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T22:24:51.353855+00:00",
    "postedAt": "2026-12-03T22:24:51.353855+00:00",
    "fromCatalog": true
@@ -3159,7 +3306,7 @@
     "S"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T22:24:51.353855+00:00",
    "postedAt": "2026-12-03T22:24:51.353855+00:00",
    "fromCatalog": true
@@ -3184,7 +3331,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T22:24:51.353855+00:00",
    "postedAt": "2026-12-03T22:24:51.353855+00:00",
    "fromCatalog": true
@@ -3209,7 +3356,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -3234,7 +3381,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -3259,7 +3406,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -3284,7 +3431,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -3308,7 +3455,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -3332,7 +3479,7 @@
     "S"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -3356,7 +3503,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -3381,7 +3528,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -3406,7 +3553,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -3431,7 +3578,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -3456,7 +3603,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -3481,7 +3628,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -3505,7 +3652,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -3529,7 +3676,7 @@
     "S"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -3554,7 +3701,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -3579,7 +3726,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -3604,7 +3751,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -3629,7 +3776,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -3653,7 +3800,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -3677,7 +3824,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -3701,7 +3848,7 @@
     "S"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -3726,7 +3873,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -3750,7 +3897,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -3775,7 +3922,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -3800,7 +3947,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -3825,7 +3972,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -3850,7 +3997,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -3875,7 +4022,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -3900,7 +4047,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -3925,7 +4072,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -3949,7 +4096,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -3973,7 +4120,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -3998,7 +4145,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -4023,7 +4170,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -4048,7 +4195,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -4073,7 +4220,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -4098,7 +4245,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -4123,7 +4270,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -4148,7 +4295,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -4172,7 +4319,7 @@
     "S"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -4197,7 +4344,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -4222,7 +4369,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -4246,7 +4393,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -4270,7 +4417,7 @@
     "S"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -4295,7 +4442,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -4320,7 +4467,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -4344,7 +4491,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -4369,7 +4516,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -4393,7 +4540,7 @@
     "S"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -4418,7 +4565,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -4442,7 +4589,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -4467,7 +4614,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -4491,7 +4638,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -4515,7 +4662,7 @@
     "S"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -4540,7 +4687,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -4564,7 +4711,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -4589,7 +4736,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -4614,7 +4761,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -4639,7 +4786,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -4663,7 +4810,7 @@
     "S"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -4688,7 +4835,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -4712,7 +4859,7 @@
     "S"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -4737,7 +4884,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -4761,7 +4908,7 @@
     "S"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -4786,7 +4933,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -4811,7 +4958,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T20:44:07.227499+00:00",
    "postedAt": "2026-12-03T20:44:07.227499+00:00",
    "fromCatalog": true
@@ -4835,7 +4982,7 @@
     "S"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T16:35:34.544091+00:00",
    "postedAt": "2026-12-03T16:35:34.544091+00:00",
    "fromCatalog": true
@@ -4857,7 +5004,7 @@
    "source": "JLab",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T09:29:08.774888+00:00",
    "postedAt": "2026-12-03T09:29:08.774888+00:00",
    "fromCatalog": true
@@ -4879,7 +5026,7 @@
    "source": "JLab",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T09:29:08.774888+00:00",
    "postedAt": "2026-12-03T09:29:08.774888+00:00",
    "fromCatalog": true
@@ -4901,7 +5048,7 @@
    "source": "JLab",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-03T09:29:08.774888+00:00",
    "postedAt": "2026-12-03T09:29:08.774888+00:00",
    "fromCatalog": true
@@ -4925,7 +5072,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-02T21:42:55.821656+00:00",
    "postedAt": "2026-12-02T21:42:55.821656+00:00",
    "fromCatalog": true
@@ -4949,7 +5096,7 @@
     "S"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-02T17:49:43.249227+00:00",
    "postedAt": "2026-12-02T17:49:43.249227+00:00",
    "fromCatalog": true
@@ -4971,7 +5118,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-02T02:11:45.153161+00:00",
    "postedAt": "2026-12-02T02:11:45.153161+00:00",
    "fromCatalog": true
@@ -4996,7 +5143,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-01T18:32:33.379039+00:00",
    "postedAt": "2026-12-01T18:32:33.379039+00:00",
    "fromCatalog": true
@@ -5020,7 +5167,7 @@
     "S"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-01T18:32:33.379039+00:00",
    "postedAt": "2026-12-01T18:32:33.379039+00:00",
    "fromCatalog": true
@@ -5045,7 +5192,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-01T18:32:33.379039+00:00",
    "postedAt": "2026-12-01T18:32:33.379039+00:00",
    "fromCatalog": true
@@ -5070,7 +5217,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-01T18:32:33.379039+00:00",
    "postedAt": "2026-12-01T18:32:33.379039+00:00",
    "fromCatalog": true
@@ -5094,7 +5241,7 @@
     "S"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-01T12:17:49.438512+00:00",
    "postedAt": "2026-12-01T12:17:49.438512+00:00",
    "fromCatalog": true
@@ -5116,7 +5263,7 @@
    "source": "Our Place",
    "sizes": [],
    "returns": "100 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-12-01T07:19:18.209602+00:00",
    "postedAt": "2026-12-01T07:19:18.209602+00:00",
    "fromCatalog": true
@@ -5141,7 +5288,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-30T22:40:40.548286+00:00",
    "postedAt": "2026-11-30T22:40:40.548286+00:00",
    "fromCatalog": true
@@ -5165,7 +5312,7 @@
     "IT 44"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-30T22:40:40.548286+00:00",
    "postedAt": "2026-11-30T22:40:40.548286+00:00",
    "fromCatalog": true
@@ -5187,7 +5334,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-30T18:35:30.085052+00:00",
    "postedAt": "2026-11-30T18:35:30.085052+00:00",
    "fromCatalog": true
@@ -5212,7 +5359,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-30T09:11:21.478193+00:00",
    "postedAt": "2026-11-30T09:11:21.478193+00:00",
    "fromCatalog": true
@@ -5234,7 +5381,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-30T09:11:21.478193+00:00",
    "postedAt": "2026-11-30T09:11:21.478193+00:00",
    "fromCatalog": true
@@ -5256,7 +5403,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-30T09:11:21.478193+00:00",
    "postedAt": "2026-11-30T09:11:21.478193+00:00",
    "fromCatalog": true
@@ -5278,7 +5425,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-30T09:11:21.478193+00:00",
    "postedAt": "2026-11-30T09:11:21.478193+00:00",
    "fromCatalog": true
@@ -5300,7 +5447,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-30T09:11:21.478193+00:00",
    "postedAt": "2026-11-30T09:11:21.478193+00:00",
    "fromCatalog": true
@@ -5325,7 +5472,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-28T02:49:53.549545+00:00",
    "postedAt": "2026-11-28T02:49:53.549545+00:00",
    "fromCatalog": true
@@ -5349,7 +5496,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5374,7 +5521,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5399,7 +5546,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5424,7 +5571,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5449,7 +5596,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5474,7 +5621,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5499,7 +5646,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5523,7 +5670,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5547,7 +5694,7 @@
     "S"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5571,7 +5718,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5596,7 +5743,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5620,7 +5767,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5644,7 +5791,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5669,7 +5816,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5694,7 +5841,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5719,7 +5866,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5743,7 +5890,7 @@
     "S"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5768,7 +5915,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5793,7 +5940,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5817,7 +5964,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5842,7 +5989,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5866,7 +6013,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5890,7 +6037,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5914,7 +6061,7 @@
     "S"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5938,7 +6085,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5962,7 +6109,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5987,7 +6134,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6012,7 +6159,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6036,7 +6183,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6060,7 +6207,7 @@
     "S"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6084,7 +6231,7 @@
     "S"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6108,7 +6255,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6132,7 +6279,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6156,7 +6303,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6180,7 +6327,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6204,7 +6351,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6228,7 +6375,7 @@
     "S"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6253,7 +6400,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6278,7 +6425,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6302,7 +6449,7 @@
     "S"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6327,7 +6474,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6352,7 +6499,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6376,7 +6523,7 @@
     "2"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6400,7 +6547,7 @@
     "2"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6424,7 +6571,7 @@
     "S"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6449,7 +6596,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6473,7 +6620,7 @@
     "S"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6498,7 +6645,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6522,7 +6669,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6546,7 +6693,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6570,7 +6717,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6595,7 +6742,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6619,7 +6766,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6643,7 +6790,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6667,7 +6814,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6691,7 +6838,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6715,7 +6862,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6739,7 +6886,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6763,7 +6910,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6787,7 +6934,7 @@
     "S"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6811,7 +6958,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6835,7 +6982,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6860,7 +7007,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6885,7 +7032,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6910,7 +7057,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6934,7 +7081,7 @@
     "S"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6959,7 +7106,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -6983,7 +7130,7 @@
     "S"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -7008,7 +7155,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -7033,7 +7180,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -7058,7 +7205,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -7082,7 +7229,7 @@
     "S"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -7106,7 +7253,7 @@
     "S"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -7130,7 +7277,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -7154,7 +7301,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -7178,7 +7325,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -7202,7 +7349,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -7226,7 +7373,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -7250,7 +7397,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -7274,7 +7421,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -7298,7 +7445,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -7322,7 +7469,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -7346,7 +7493,7 @@
     "S"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -7370,7 +7517,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -7394,7 +7541,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -7418,7 +7565,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -7442,7 +7589,7 @@
     "S"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -7467,7 +7614,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -7491,7 +7638,7 @@
     "S"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -7515,7 +7662,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -7540,7 +7687,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T12:42:37.442930+00:00",
    "postedAt": "2026-11-27T12:42:37.442930+00:00",
    "fromCatalog": true
@@ -7565,7 +7712,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T12:42:37.442930+00:00",
    "postedAt": "2026-11-27T12:42:37.442930+00:00",
    "fromCatalog": true
@@ -7590,7 +7737,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T12:42:37.442930+00:00",
    "postedAt": "2026-11-27T12:42:37.442930+00:00",
    "fromCatalog": true
@@ -7612,7 +7759,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T11:36:36.812509+00:00",
    "postedAt": "2026-11-27T11:36:36.812509+00:00",
    "fromCatalog": true
@@ -7634,7 +7781,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T11:36:36.812509+00:00",
    "postedAt": "2026-11-27T11:36:36.812509+00:00",
    "fromCatalog": true
@@ -7656,7 +7803,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T11:36:36.812509+00:00",
    "postedAt": "2026-11-27T11:36:36.812509+00:00",
    "fromCatalog": true
@@ -7678,7 +7825,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-27T11:36:36.812509+00:00",
    "postedAt": "2026-11-27T11:36:36.812509+00:00",
    "fromCatalog": true
@@ -7700,7 +7847,7 @@
    "source": "Our Place",
    "sizes": [],
    "returns": "100 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-26T17:20:09.950791+00:00",
    "postedAt": "2026-11-26T17:20:09.950791+00:00",
    "fromCatalog": true
@@ -7722,7 +7869,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-26T16:10:16.037428+00:00",
    "postedAt": "2026-11-26T16:10:16.037428+00:00",
    "fromCatalog": true
@@ -7744,7 +7891,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-26T04:50:32.525785+00:00",
    "postedAt": "2026-11-26T04:50:32.525785+00:00",
    "fromCatalog": true
@@ -7766,7 +7913,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-25T18:20:17.763599+00:00",
    "postedAt": "2026-11-25T18:20:17.763599+00:00",
    "fromCatalog": true
@@ -7788,7 +7935,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-25T18:20:17.763599+00:00",
    "postedAt": "2026-11-25T18:20:17.763599+00:00",
    "fromCatalog": true
@@ -7810,7 +7957,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-25T18:20:17.763599+00:00",
    "postedAt": "2026-11-25T18:20:17.763599+00:00",
    "fromCatalog": true
@@ -7832,7 +7979,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-25T18:20:17.763599+00:00",
    "postedAt": "2026-11-25T18:20:17.763599+00:00",
    "fromCatalog": true
@@ -7854,7 +8001,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-25T18:20:17.763599+00:00",
    "postedAt": "2026-11-25T18:20:17.763599+00:00",
    "fromCatalog": true
@@ -7876,7 +8023,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-25T18:20:17.763599+00:00",
    "postedAt": "2026-11-25T18:20:17.763599+00:00",
    "fromCatalog": true
@@ -7898,7 +8045,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-25T12:57:58.127395+00:00",
    "postedAt": "2026-11-25T12:57:58.127395+00:00",
    "fromCatalog": true
@@ -7920,7 +8067,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-25T12:57:58.127395+00:00",
    "postedAt": "2026-11-25T12:57:58.127395+00:00",
    "fromCatalog": true
@@ -7942,7 +8089,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-25T12:57:58.127395+00:00",
    "postedAt": "2026-11-25T12:57:58.127395+00:00",
    "fromCatalog": true
@@ -7964,7 +8111,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-25T12:57:58.127395+00:00",
    "postedAt": "2026-11-25T12:57:58.127395+00:00",
    "fromCatalog": true
@@ -7986,7 +8133,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-25T12:57:58.127395+00:00",
    "postedAt": "2026-11-25T12:57:58.127395+00:00",
    "fromCatalog": true
@@ -8008,7 +8155,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-25T12:57:58.127395+00:00",
    "postedAt": "2026-11-25T12:57:58.127395+00:00",
    "fromCatalog": true
@@ -8030,7 +8177,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-25T12:57:58.127395+00:00",
    "postedAt": "2026-11-25T12:57:58.127395+00:00",
    "fromCatalog": true
@@ -8052,7 +8199,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-25T12:57:58.127395+00:00",
    "postedAt": "2026-11-25T12:57:58.127395+00:00",
    "fromCatalog": true
@@ -8074,7 +8221,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-25T12:57:58.127395+00:00",
    "postedAt": "2026-11-25T12:57:58.127395+00:00",
    "fromCatalog": true
@@ -8096,7 +8243,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-25T12:57:58.127395+00:00",
    "postedAt": "2026-11-25T12:57:58.127395+00:00",
    "fromCatalog": true
@@ -8118,7 +8265,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-25T12:57:58.127395+00:00",
    "postedAt": "2026-11-25T12:57:58.127395+00:00",
    "fromCatalog": true
@@ -8140,7 +8287,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-25T12:57:58.127395+00:00",
    "postedAt": "2026-11-25T12:57:58.127395+00:00",
    "fromCatalog": true
@@ -8162,7 +8309,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-25T12:57:58.127395+00:00",
    "postedAt": "2026-11-25T12:57:58.127395+00:00",
    "fromCatalog": true
@@ -8184,7 +8331,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-25T12:57:58.127395+00:00",
    "postedAt": "2026-11-25T12:57:58.127395+00:00",
    "fromCatalog": true
@@ -8206,7 +8353,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-25T12:57:58.127395+00:00",
    "postedAt": "2026-11-25T12:57:58.127395+00:00",
    "fromCatalog": true
@@ -8228,7 +8375,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-25T12:57:58.127395+00:00",
    "postedAt": "2026-11-25T12:57:58.127395+00:00",
    "fromCatalog": true
@@ -8250,7 +8397,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-25T12:57:58.127395+00:00",
    "postedAt": "2026-11-25T12:57:58.127395+00:00",
    "fromCatalog": true
@@ -8272,7 +8419,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-25T12:57:58.127395+00:00",
    "postedAt": "2026-11-25T12:57:58.127395+00:00",
    "fromCatalog": true
@@ -8294,7 +8441,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-25T12:57:58.127395+00:00",
    "postedAt": "2026-11-25T12:57:58.127395+00:00",
    "fromCatalog": true
@@ -8316,7 +8463,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-25T12:57:58.127395+00:00",
    "postedAt": "2026-11-25T12:57:58.127395+00:00",
    "fromCatalog": true
@@ -8338,7 +8485,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-25T12:57:58.127395+00:00",
    "postedAt": "2026-11-25T12:57:58.127395+00:00",
    "fromCatalog": true
@@ -8360,7 +8507,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-24T06:45:21.290301+00:00",
    "postedAt": "2026-11-24T06:45:21.290301+00:00",
    "fromCatalog": true
@@ -8382,7 +8529,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-23T17:44:43.484626+00:00",
    "postedAt": "2026-11-23T17:44:43.484626+00:00",
    "fromCatalog": true
@@ -8407,7 +8554,7 @@
     "M"
    ],
    "returns": "Free returns, 30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-23T16:48:43.128112+00:00",
    "postedAt": "2026-11-23T16:48:43.128112+00:00",
    "fromCatalog": true
@@ -8429,7 +8576,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-21T07:56:52.475953+00:00",
    "postedAt": "2026-11-21T07:56:52.475953+00:00",
    "fromCatalog": true
@@ -8451,7 +8598,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-20T15:46:32.904267+00:00",
    "postedAt": "2026-11-20T15:46:32.904267+00:00",
    "fromCatalog": true
@@ -8473,7 +8620,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-20T15:46:32.904267+00:00",
    "postedAt": "2026-11-20T15:46:32.904267+00:00",
    "fromCatalog": true
@@ -8495,7 +8642,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-20T15:46:32.904267+00:00",
    "postedAt": "2026-11-20T15:46:32.904267+00:00",
    "fromCatalog": true
@@ -8517,7 +8664,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-20T15:46:32.904267+00:00",
    "postedAt": "2026-11-20T15:46:32.904267+00:00",
    "fromCatalog": true
@@ -8539,7 +8686,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-20T15:46:32.904267+00:00",
    "postedAt": "2026-11-20T15:46:32.904267+00:00",
    "fromCatalog": true
@@ -8561,7 +8708,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-20T15:46:32.904267+00:00",
    "postedAt": "2026-11-20T15:46:32.904267+00:00",
    "fromCatalog": true
@@ -8583,7 +8730,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-20T13:56:49.984465+00:00",
    "postedAt": "2026-11-20T13:56:49.984465+00:00",
    "fromCatalog": true
@@ -8605,7 +8752,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-20T13:56:49.984465+00:00",
    "postedAt": "2026-11-20T13:56:49.984465+00:00",
    "fromCatalog": true
@@ -8627,7 +8774,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T19:44:58.982214+00:00",
    "postedAt": "2026-11-19T19:44:58.982214+00:00",
    "fromCatalog": true
@@ -8652,7 +8799,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T15:39:35.971956+00:00",
    "postedAt": "2026-11-19T15:39:35.971956+00:00",
    "fromCatalog": true
@@ -8677,7 +8824,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T15:39:35.971956+00:00",
    "postedAt": "2026-11-19T15:39:35.971956+00:00",
    "fromCatalog": true
@@ -8702,7 +8849,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T15:39:35.971956+00:00",
    "postedAt": "2026-11-19T15:39:35.971956+00:00",
    "fromCatalog": true
@@ -8726,7 +8873,7 @@
     "OS"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T15:39:35.971956+00:00",
    "postedAt": "2026-11-19T15:39:35.971956+00:00",
    "fromCatalog": true
@@ -8750,7 +8897,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T15:39:35.971956+00:00",
    "postedAt": "2026-11-19T15:39:35.971956+00:00",
    "fromCatalog": true
@@ -8775,7 +8922,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T14:39:26.373359+00:00",
    "postedAt": "2026-11-19T14:39:26.373359+00:00",
    "fromCatalog": true
@@ -8800,7 +8947,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T13:46:25.237280+00:00",
    "postedAt": "2026-11-19T13:46:25.237280+00:00",
    "fromCatalog": true
@@ -8824,7 +8971,7 @@
     "OS"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T13:46:25.237280+00:00",
    "postedAt": "2026-11-19T13:46:25.237280+00:00",
    "fromCatalog": true
@@ -8848,7 +8995,7 @@
     "OS"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T13:46:25.237280+00:00",
    "postedAt": "2026-11-19T13:46:25.237280+00:00",
    "fromCatalog": true
@@ -8873,7 +9020,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T13:46:25.237280+00:00",
    "postedAt": "2026-11-19T13:46:25.237280+00:00",
    "fromCatalog": true
@@ -8898,7 +9045,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T13:46:25.237280+00:00",
    "postedAt": "2026-11-19T13:46:25.237280+00:00",
    "fromCatalog": true
@@ -8923,7 +9070,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T13:46:25.237280+00:00",
    "postedAt": "2026-11-19T13:46:25.237280+00:00",
    "fromCatalog": true
@@ -8947,7 +9094,7 @@
     "OS"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T13:46:25.237280+00:00",
    "postedAt": "2026-11-19T13:46:25.237280+00:00",
    "fromCatalog": true
@@ -8971,7 +9118,7 @@
     "OS"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T13:46:25.237280+00:00",
    "postedAt": "2026-11-19T13:46:25.237280+00:00",
    "fromCatalog": true
@@ -8995,7 +9142,7 @@
     "OS"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T13:46:25.237280+00:00",
    "postedAt": "2026-11-19T13:46:25.237280+00:00",
    "fromCatalog": true
@@ -9019,7 +9166,7 @@
     "OS"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T13:46:25.237280+00:00",
    "postedAt": "2026-11-19T13:46:25.237280+00:00",
    "fromCatalog": true
@@ -9043,7 +9190,7 @@
     "OS"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T13:46:25.237280+00:00",
    "postedAt": "2026-11-19T13:46:25.237280+00:00",
    "fromCatalog": true
@@ -9068,7 +9215,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T13:46:25.237280+00:00",
    "postedAt": "2026-11-19T13:46:25.237280+00:00",
    "fromCatalog": true
@@ -9092,7 +9239,7 @@
     "S"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T13:46:25.237280+00:00",
    "postedAt": "2026-11-19T13:46:25.237280+00:00",
    "fromCatalog": true
@@ -9117,7 +9264,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T13:46:25.237280+00:00",
    "postedAt": "2026-11-19T13:46:25.237280+00:00",
    "fromCatalog": true
@@ -9142,7 +9289,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T13:46:25.237280+00:00",
    "postedAt": "2026-11-19T13:46:25.237280+00:00",
    "fromCatalog": true
@@ -9166,7 +9313,7 @@
     "OS"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T13:46:25.237280+00:00",
    "postedAt": "2026-11-19T13:46:25.237280+00:00",
    "fromCatalog": true
@@ -9191,7 +9338,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T13:46:25.237280+00:00",
    "postedAt": "2026-11-19T13:46:25.237280+00:00",
    "fromCatalog": true
@@ -9216,7 +9363,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T13:46:25.237280+00:00",
    "postedAt": "2026-11-19T13:46:25.237280+00:00",
    "fromCatalog": true
@@ -9240,7 +9387,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T13:46:25.237280+00:00",
    "postedAt": "2026-11-19T13:46:25.237280+00:00",
    "fromCatalog": true
@@ -9264,7 +9411,7 @@
     "S"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T13:46:25.237280+00:00",
    "postedAt": "2026-11-19T13:46:25.237280+00:00",
    "fromCatalog": true
@@ -9289,7 +9436,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T12:22:33.826610+00:00",
    "postedAt": "2026-11-19T12:22:33.826610+00:00",
    "fromCatalog": true
@@ -9313,7 +9460,7 @@
     "OS"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T12:22:33.826610+00:00",
    "postedAt": "2026-11-19T12:22:33.826610+00:00",
    "fromCatalog": true
@@ -9337,7 +9484,7 @@
     "OS"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T12:22:33.826610+00:00",
    "postedAt": "2026-11-19T12:22:33.826610+00:00",
    "fromCatalog": true
@@ -9362,7 +9509,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T12:22:33.826610+00:00",
    "postedAt": "2026-11-19T12:22:33.826610+00:00",
    "fromCatalog": true
@@ -9387,7 +9534,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T12:22:33.826610+00:00",
    "postedAt": "2026-11-19T12:22:33.826610+00:00",
    "fromCatalog": true
@@ -9412,7 +9559,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T12:22:33.826610+00:00",
    "postedAt": "2026-11-19T12:22:33.826610+00:00",
    "fromCatalog": true
@@ -9436,7 +9583,7 @@
     "OS"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T12:22:33.826610+00:00",
    "postedAt": "2026-11-19T12:22:33.826610+00:00",
    "fromCatalog": true
@@ -9460,7 +9607,7 @@
     "OS"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T12:22:33.826610+00:00",
    "postedAt": "2026-11-19T12:22:33.826610+00:00",
    "fromCatalog": true
@@ -9485,7 +9632,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T12:22:33.826610+00:00",
    "postedAt": "2026-11-19T12:22:33.826610+00:00",
    "fromCatalog": true
@@ -9509,7 +9656,7 @@
     "OS"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T12:22:33.826610+00:00",
    "postedAt": "2026-11-19T12:22:33.826610+00:00",
    "fromCatalog": true
@@ -9533,7 +9680,7 @@
     "OS"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T12:22:33.826610+00:00",
    "postedAt": "2026-11-19T12:22:33.826610+00:00",
    "fromCatalog": true
@@ -9558,7 +9705,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T12:22:33.826610+00:00",
    "postedAt": "2026-11-19T12:22:33.826610+00:00",
    "fromCatalog": true
@@ -9583,7 +9730,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T12:22:33.826610+00:00",
    "postedAt": "2026-11-19T12:22:33.826610+00:00",
    "fromCatalog": true
@@ -9608,7 +9755,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T12:22:33.826610+00:00",
    "postedAt": "2026-11-19T12:22:33.826610+00:00",
    "fromCatalog": true
@@ -9633,7 +9780,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T12:22:33.826610+00:00",
    "postedAt": "2026-11-19T12:22:33.826610+00:00",
    "fromCatalog": true
@@ -9657,7 +9804,7 @@
     "S"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T12:22:33.826610+00:00",
    "postedAt": "2026-11-19T12:22:33.826610+00:00",
    "fromCatalog": true
@@ -9681,7 +9828,7 @@
     "S"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T12:22:33.826610+00:00",
    "postedAt": "2026-11-19T12:22:33.826610+00:00",
    "fromCatalog": true
@@ -9705,7 +9852,7 @@
     "S"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T12:22:33.826610+00:00",
    "postedAt": "2026-11-19T12:22:33.826610+00:00",
    "fromCatalog": true
@@ -9730,7 +9877,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T12:22:33.826610+00:00",
    "postedAt": "2026-11-19T12:22:33.826610+00:00",
    "fromCatalog": true
@@ -9752,7 +9899,7 @@
    "source": "JLab",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-19T08:03:54.194796+00:00",
    "postedAt": "2026-11-19T08:03:54.194796+00:00",
    "fromCatalog": true
@@ -9774,7 +9921,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-18T16:39:47.181405+00:00",
    "postedAt": "2026-11-18T16:39:47.181405+00:00",
    "fromCatalog": true
@@ -9796,7 +9943,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-18T05:43:49.569839+00:00",
    "postedAt": "2026-11-18T05:43:49.569839+00:00",
    "fromCatalog": true
@@ -9818,7 +9965,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -9840,7 +9987,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -9862,7 +10009,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -9884,7 +10031,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -9906,7 +10053,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -9928,7 +10075,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -9950,7 +10097,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -9972,7 +10119,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -9994,7 +10141,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -10016,7 +10163,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -10038,7 +10185,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -10060,7 +10207,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -10082,7 +10229,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -10104,7 +10251,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -10126,7 +10273,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -10148,7 +10295,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -10170,7 +10317,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -10192,7 +10339,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -10214,7 +10361,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -10236,7 +10383,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -10258,7 +10405,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -10280,7 +10427,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -10302,7 +10449,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -10324,7 +10471,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -10346,7 +10493,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -10368,7 +10515,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -10390,7 +10537,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -10412,7 +10559,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -10434,7 +10581,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -10456,7 +10603,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -10478,7 +10625,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-16T16:44:25.212776+00:00",
    "postedAt": "2026-11-16T16:44:25.212776+00:00",
    "fromCatalog": true
@@ -10500,7 +10647,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T11:36:08.977112+00:00",
    "postedAt": "2026-11-13T11:36:08.977112+00:00",
    "fromCatalog": true
@@ -10522,7 +10669,7 @@
    "source": "Our Place",
    "sizes": [],
    "returns": "100 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -10544,7 +10691,7 @@
    "source": "Our Place",
    "sizes": [],
    "returns": "100 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -10566,7 +10713,7 @@
    "source": "Our Place",
    "sizes": [],
    "returns": "100 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -10588,7 +10735,7 @@
    "source": "Our Place",
    "sizes": [],
    "returns": "100 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -10610,7 +10757,7 @@
    "source": "Our Place",
    "sizes": [],
    "returns": "100 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -10632,7 +10779,7 @@
    "source": "Our Place",
    "sizes": [],
    "returns": "100 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -10654,7 +10801,7 @@
    "source": "Our Place",
    "sizes": [],
    "returns": "100 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -10676,7 +10823,7 @@
    "source": "Our Place",
    "sizes": [],
    "returns": "100 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -10698,7 +10845,7 @@
    "source": "Our Place",
    "sizes": [],
    "returns": "100 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -10720,7 +10867,7 @@
    "source": "Our Place",
    "sizes": [],
    "returns": "100 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -10742,7 +10889,7 @@
    "source": "Our Place",
    "sizes": [],
    "returns": "100 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -10764,7 +10911,7 @@
    "source": "Our Place",
    "sizes": [],
    "returns": "100 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -10786,7 +10933,7 @@
    "source": "Our Place",
    "sizes": [],
    "returns": "100 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -10808,7 +10955,7 @@
    "source": "Our Place",
    "sizes": [],
    "returns": "100 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -10830,7 +10977,7 @@
    "source": "JLab",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -10852,7 +10999,7 @@
    "source": "JLab",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -10874,7 +11021,7 @@
    "source": "JLab",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -10896,7 +11043,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -10918,7 +11065,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -10940,7 +11087,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -10962,7 +11109,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -10984,7 +11131,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11006,7 +11153,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11028,7 +11175,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11050,7 +11197,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11072,7 +11219,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11094,7 +11241,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11116,7 +11263,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11138,7 +11285,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11160,7 +11307,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11182,7 +11329,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11204,7 +11351,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11226,7 +11373,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11248,7 +11395,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11270,7 +11417,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11292,7 +11439,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11314,7 +11461,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11336,7 +11483,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11358,7 +11505,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11380,7 +11527,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11402,7 +11549,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11424,7 +11571,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11446,7 +11593,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11468,7 +11615,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11490,7 +11637,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11512,7 +11659,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11534,7 +11681,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11556,7 +11703,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11578,7 +11725,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11600,7 +11747,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11622,7 +11769,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11644,7 +11791,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11666,7 +11813,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11688,7 +11835,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11710,7 +11857,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11732,7 +11879,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11754,7 +11901,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11776,7 +11923,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11798,7 +11945,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11820,7 +11967,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11842,7 +11989,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11864,7 +12011,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11886,7 +12033,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11908,7 +12055,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11930,7 +12077,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11952,7 +12099,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11974,7 +12121,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -11996,7 +12143,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -12018,7 +12165,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -12040,7 +12187,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -12062,7 +12209,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -12084,7 +12231,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -12106,7 +12253,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -12128,7 +12275,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -12150,7 +12297,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -12172,7 +12319,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -12194,7 +12341,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -12216,7 +12363,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -12240,7 +12387,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T08:58:07.032846+00:00",
    "postedAt": "2026-11-13T08:58:07.032846+00:00",
    "fromCatalog": true
@@ -12264,7 +12411,7 @@
     "S"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T08:58:07.032846+00:00",
    "postedAt": "2026-11-13T08:58:07.032846+00:00",
    "fromCatalog": true
@@ -12289,7 +12436,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T08:58:07.032846+00:00",
    "postedAt": "2026-11-13T08:58:07.032846+00:00",
    "fromCatalog": true
@@ -12313,7 +12460,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T08:58:07.032846+00:00",
    "postedAt": "2026-11-13T08:58:07.032846+00:00",
    "fromCatalog": true
@@ -12337,7 +12484,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T08:58:07.032846+00:00",
    "postedAt": "2026-11-13T08:58:07.032846+00:00",
    "fromCatalog": true
@@ -12361,7 +12508,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T08:58:07.032846+00:00",
    "postedAt": "2026-11-13T08:58:07.032846+00:00",
    "fromCatalog": true
@@ -12385,7 +12532,7 @@
     "S/M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T08:58:07.032846+00:00",
    "postedAt": "2026-11-13T08:58:07.032846+00:00",
    "fromCatalog": true
@@ -12409,7 +12556,7 @@
     "S/M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T08:58:07.032846+00:00",
    "postedAt": "2026-11-13T08:58:07.032846+00:00",
    "fromCatalog": true
@@ -12433,7 +12580,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T08:58:07.032846+00:00",
    "postedAt": "2026-11-13T08:58:07.032846+00:00",
    "fromCatalog": true
@@ -12457,7 +12604,7 @@
     "11"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T08:58:07.032846+00:00",
    "postedAt": "2026-11-13T08:58:07.032846+00:00",
    "fromCatalog": true
@@ -12481,7 +12628,7 @@
     "11"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T08:58:07.032846+00:00",
    "postedAt": "2026-11-13T08:58:07.032846+00:00",
    "fromCatalog": true
@@ -12505,7 +12652,7 @@
     "S"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T08:58:07.032846+00:00",
    "postedAt": "2026-11-13T08:58:07.032846+00:00",
    "fromCatalog": true
@@ -12529,7 +12676,7 @@
     "11"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T08:58:07.032846+00:00",
    "postedAt": "2026-11-13T08:58:07.032846+00:00",
    "fromCatalog": true
@@ -12553,7 +12700,7 @@
     "S"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-07T01:07:53.565786+00:00",
+   "verified": "2026-12-07T02:25:38.523158+00:00",
    "foundAt": "2026-11-13T08:58:07.032846+00:00",
    "postedAt": "2026-11-13T08:58:07.032846+00:00",
    "fromCatalog": true
