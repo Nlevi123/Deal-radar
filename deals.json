@@ -1,27 +1,1369 @@
 {
- "updatedAt": "2026-12-25T00:03:21.161170+00:00",
- "lastRunFound": 24,
+ "updatedAt": "2026-12-25T05:49:50.209520+00:00",
+ "lastRunFound": 65,
  "deals": [
   {
-   "id": "sh-www.stanley1913.com-6851712188475",
-   "title": "Stanley The AeroLight\u2122 Transit Bottle | 16 OZ",
-   "brand": "Stanley",
-   "store": "Stanley",
-   "url": "https://www.stanley1913.com/products/the-aerolight-transit-bottle-16-oz",
-   "post": "https://www.stanley1913.com/products/the-aerolight-transit-bottle-16-oz",
-   "img": "https://cdn.shopify.com/s/files/1/0375/3269/6635/files/Web_PNG_Square-TheAeroLight_TransitBottle16OZ-HammertoneGreen-Front.png?v=1773325580&width=480",
-   "price": 15.0,
-   "was": 30.0,
-   "pct": 50,
-   "tier": "good",
-   "cat": "household",
+   "id": "sh-www.mous.co-7338043670586",
+   "title": "N/A Limitless Phone Case - Aramid Fibre",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/limitless-magnetic-compatible-phone-case-aramid_fibre",
+   "post": "https://www.mous.co/products/limitless-magnetic-compatible-phone-case-aramid_fibre",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i18_Limitless_PDP_Thumbnail_Aramid.jpg?v=1788973441&width=480",
+   "price": 20.99,
+   "was": 84.99,
+   "pct": 75,
+   "tier": "fire",
+   "cat": "accessories",
    "priority": true,
-   "source": "Stanley",
+   "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
-   "foundAt": "2026-12-25T00:03:21.161170+00:00",
-   "postedAt": "2026-12-25T00:03:21.161170+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-2514525519930",
+   "title": "N/A Tempered Glass Screen Protector (2 Pack)",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/tempered-glass-screen-protector",
+   "post": "https://www.mous.co/products/tempered-glass-screen-protector",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/PDP-Product-Card-Asset-Glass.png?v=1772042593&width=480",
+   "price": 7.99,
+   "was": 44.99,
+   "pct": 82,
+   "tier": "fire",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7057032282170",
+   "title": "N/A Super Thin Phone Case - Black",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/super-thin-magsafe-compatible-phone-case-black",
+   "post": "https://www.mous.co/products/super-thin-magsafe-compatible-phone-case-black",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i18_Super_Thin_PDP_Thumbnail_Black.jpg?v=1788973418&width=480",
+   "price": 12.99,
+   "was": 54.99,
+   "pct": 76,
+   "tier": "fire",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7057032314938",
+   "title": "N/A Ultra Thin Phone Case - Aramid Fibre",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/ultra-thin-magsafe-compatible-phone-case-aramid_fibre",
+   "post": "https://www.mous.co/products/ultra-thin-magsafe-compatible-phone-case-aramid_fibre",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i18Pro_Weave_PDP_Thumbnail_Silver.jpg?v=1788973403&width=480",
+   "price": 38.99,
+   "was": 64.99,
+   "pct": 40,
+   "tier": "good",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-2514525552698",
+   "title": "N/A TPU Screen Protector (2 Pack)",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/tpu-screen-protector-1",
+   "post": "https://www.mous.co/products/tpu-screen-protector-1",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/products/Lim-3-i19-6.1---screen-protect.153-1080_5ac09462-951e-4c48-ad38-6449b13d060e.jpg?v=1607083307&width=480",
+   "price": 3.99,
+   "was": 9.99,
+   "pct": 60,
+   "tier": "fire",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-6729431089210",
+   "title": "N/A IntraLock\u00ae Phone Case - Black",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/magsafe-compatible-intralock-phone-case-intralock",
+   "post": "https://www.mous.co/products/magsafe-compatible-intralock-phone-case-intralock",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i17_Pro_Product_Gallery_IntraLock_Collection_Page_Silver.jpg?v=1765463154&width=480",
+   "price": 17.99,
+   "was": 59.99,
+   "pct": 70,
+   "tier": "fire",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7009330298938",
+   "title": "N/A Protective Sleeve With Handle",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/macbook-pro-sleeve-with-handle",
+   "post": "https://www.mous.co/products/macbook-pro-sleeve-with-handle",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/products/1080x1080_MacbookSleeve16_Front.jpg?v=1765301509&width=480",
+   "price": 65.99,
+   "was": 109.99,
+   "pct": 40,
+   "tier": "good",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7023505637434",
+   "title": "N/A USB A to USB C Cable",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/usb-a-to-usb-c-charging-cable",
+   "post": "https://www.mous.co/products/usb-a-to-usb-c-charging-cable",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/products/GroovyC-AHeads1.5m_0b466fa6-93d9-4fd7-ad90-18e164e53af7.jpg?v=1677837844&width=480",
+   "price": 20.99,
+   "was": 29.99,
+   "pct": 30,
+   "tier": "good",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7270842925114",
+   "title": "N/A Super Thin Phone Case - Stone Blue",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/super-thin-pixel-magsafe-compatible-phone-case-stone_blue",
+   "post": "https://www.mous.co/products/super-thin-pixel-magsafe-compatible-phone-case-stone_blue",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/Pixel8aSuperThinCUSCOBluePerspectiveBack.jpg?v=1765463209&width=480",
+   "price": 12.99,
+   "was": 34.99,
+   "pct": 63,
+   "tier": "fire",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7321690701882",
+   "title": "N/A Super Thin Phone Case - Warm Taupe",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/super-thin-pixel-magsafe-compatible-phone-case-warm_taupe",
+   "post": "https://www.mous.co/products/super-thin-pixel-magsafe-compatible-phone-case-warm_taupe",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/Pixel_9_Pro_Super_Thin_Mushroom_Perspective_f46f8afc-9554-4f27-93d9-9e1d053a3a41.jpg?v=1765463244&width=480",
+   "price": 16.99,
+   "was": 39.99,
+   "pct": 58,
+   "tier": "good",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7321690832954",
+   "title": "N/A Super Thin Phone Case - Jet Black",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/super-thin-pixel-fold-phone-case-jet_black",
+   "post": "https://www.mous.co/products/super-thin-pixel-fold-phone-case-jet_black",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/Pixel9FoldSuperThinBlackFolded.jpg?v=1723463300&width=480",
+   "price": 13.99,
+   "was": 34.99,
+   "pct": 60,
+   "tier": "fire",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7498320314426",
+   "title": "N/A Card Wallet",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/card-wallet-upsell",
+   "post": "https://www.mous.co/products/card-wallet-upsell",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/MagsafeCompatibleCardWalletBLK2-0-1.jpg?v=1788973008&width=480",
+   "price": 34.99,
+   "was": 49.99,
+   "pct": 30,
+   "tier": "good",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7321690669114",
+   "title": "N/A Super Thin Phone Case - Blush Pink",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/super-thin-pixel-magsafe-compatible-phone-case-blush_pink",
+   "post": "https://www.mous.co/products/super-thin-pixel-magsafe-compatible-phone-case-blush_pink",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/Pixel9ProSuperThinIrisPerspective.jpg?v=1723463282&width=480",
+   "price": 15.99,
+   "was": 39.99,
+   "pct": 60,
+   "tier": "fire",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7321690767418",
+   "title": "N/A Super Thin Phone Case - Mint Green",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/super-thin-pixel-magsafe-compatible-phone-case-mint_green",
+   "post": "https://www.mous.co/products/super-thin-pixel-magsafe-compatible-phone-case-mint_green",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/Pixel9ProSuperThinSagePerspective.jpg?v=1723463292&width=480",
+   "price": 16.99,
+   "was": 39.99,
+   "pct": 58,
+   "tier": "good",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7338044424250",
+   "title": "N/A Limitless Phone Case - Black Leather",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/limitless-magnetic-compatible-phone-case-black-leather",
+   "post": "https://www.mous.co/products/limitless-magnetic-compatible-phone-case-black-leather",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i18_Limitless_PDP_Thumbnail_Leather.jpg?v=1788973441&width=480",
+   "price": 25.99,
+   "was": 84.99,
+   "pct": 69,
+   "tier": "fire",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7338044194874",
+   "title": "N/A Limitless Phone Case - Bamboo",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/limitless-magnetic-compatible-phone-case-bamboo",
+   "post": "https://www.mous.co/products/limitless-magnetic-compatible-phone-case-bamboo",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i17_Pro_Product_Gallery_Bamboo_Collection_Page_Silver.jpg?v=1765463423&width=480",
+   "price": 27.99,
+   "was": 74.99,
+   "pct": 63,
+   "tier": "fire",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7338043932730",
+   "title": "N/A Clarity Phone Case - Clear Magsafe",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/protective-clear-phone-case-magnetic-clarity",
+   "post": "https://www.mous.co/products/protective-clear-phone-case-magnetic-clarity",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i18_Clarity_PDP_Thumbnail_Black_Magsafe.jpg?v=1788973421&width=480",
+   "price": 19.99,
+   "was": 69.99,
+   "pct": 71,
+   "tier": "fire",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7338045112378",
+   "title": "N/A Limitless Phone Case - Silver Pearl",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/limitless-magsafe-compatible-phone-case-silver-pearl",
+   "post": "https://www.mous.co/products/limitless-magsafe-compatible-phone-case-silver-pearl",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i17_Pro_Product_Gallery_Silver_Pearl_Collection_Page_Silver.jpg?v=1765463375&width=480",
+   "price": 25.99,
+   "was": 69.99,
+   "pct": 63,
+   "tier": "fire",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7338045374522",
+   "title": "N/A Limitless Phone Case - Speckled Fabric",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/limitless-magnetic-compatible-phone-case-speckled-fabric",
+   "post": "https://www.mous.co/products/limitless-magnetic-compatible-phone-case-speckled-fabric",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i18_Limitless_PDP_Thumbnail_Speckle.jpg?v=1788973441&width=480",
+   "price": 19.99,
+   "was": 74.99,
+   "pct": 73,
+   "tier": "fire",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7338045767738",
+   "title": "N/A Limitless Phone Case - Walnut",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/limitless-magnetic-compatible-phone-case-walnut",
+   "post": "https://www.mous.co/products/limitless-magnetic-compatible-phone-case-walnut",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i18_Limitless_PDP_Thumbnail_Walnut.jpg?v=1788973473&width=480",
+   "price": 19.99,
+   "was": 74.99,
+   "pct": 73,
+   "tier": "fire",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7338045931578",
+   "title": "N/A Super Thin Phone Case - Stone",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/super-thin-2-magsafe-compatible-phone-case-stone",
+   "post": "https://www.mous.co/products/super-thin-2-magsafe-compatible-phone-case-stone",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i18_Super_Thin_PDP_Thumbnail_Dark_Stone.jpg?v=1788973433&width=480",
+   "price": 13.99,
+   "was": 39.99,
+   "pct": 65,
+   "tier": "fire",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7338046062650",
+   "title": "N/A Super Thin Phone Case - Clear",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/super-thin_phone_case-clear",
+   "post": "https://www.mous.co/products/super-thin_phone_case-clear",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i17_Air_Product_Gallery_Superthin_Clear_Collection_Page.jpg?v=1765463146&width=480",
+   "price": 13.99,
+   "was": 39.99,
+   "pct": 65,
+   "tier": "fire",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7338045734970",
+   "title": "N/A Limitless Phone Case - Light Stone",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/limitless-magnetic-protective-phone-case-light-stone",
+   "post": "https://www.mous.co/products/limitless-magnetic-protective-phone-case-light-stone",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i17-Pro-Product-Gallery-Stone-Collection-Page.jpg?v=1772042598&width=480",
+   "price": 42.99,
+   "was": 69.99,
+   "pct": 39,
+   "tier": "good",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7321690865722",
+   "title": "N/A Super Thin Phone Case - Warm Taupe",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/super-thin-pixel-fold-phone-case-warm_taupe",
+   "post": "https://www.mous.co/products/super-thin-pixel-fold-phone-case-warm_taupe",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/Pixel9FoldSuperThinMushroomFolded.jpg?v=1723463300&width=480",
+   "price": 13.99,
+   "was": 34.99,
+   "pct": 60,
+   "tier": "fire",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7445104525370",
+   "title": "N/A Screen Protector",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/screen-protector",
+   "post": "https://www.mous.co/products/screen-protector",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/PDP_Product_Card_Asset_Glass.png?v=1763716486&width=480",
+   "price": 8.99,
+   "was": 49.99,
+   "pct": 82,
+   "tier": "fire",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7319541252154",
+   "title": "N/A Aramid Fibre Wireless Charging Pad",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/wireless-charging-pad-with-qi2-aramid_fibre",
+   "post": "https://www.mous.co/products/wireless-charging-pad-with-qi2-aramid_fibre",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/LOWMOSingleAramid1.jpg?v=1722938499&width=480",
+   "price": 35.99,
+   "was": 59.99,
+   "pct": 40,
+   "tier": "good",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7338046029882",
+   "title": "N/A Super Thin Phone Case - Clear Magsafe",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/super-thin_magsafe_phone_case-clear",
+   "post": "https://www.mous.co/products/super-thin_magsafe_phone_case-clear",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i17_Air_Product_Gallery_Superthin_MS_Clear_Collection_Page.jpg?v=1765816223&width=480",
+   "price": 15.99,
+   "was": 44.99,
+   "pct": 64,
+   "tier": "fire",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7338044915770",
+   "title": "N/A Limitless Phone Case - Marine",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/limitless-magnetic-protective-phone-case-marine",
+   "post": "https://www.mous.co/products/limitless-magnetic-protective-phone-case-marine",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i18_Limitless_PDP_Thumbnail_Marine.jpg?v=1788973404&width=480",
+   "price": 45.99,
+   "was": 69.99,
+   "pct": 34,
+   "tier": "good",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7338045898810",
+   "title": "N/A Super Thin Phone Case - Marine",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/super-thin-2-magsafe-compatible-phone-case-marine",
+   "post": "https://www.mous.co/products/super-thin-2-magsafe-compatible-phone-case-marine",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i16Pro-SuperThin-Navy-Perspective-Left.jpg?v=1765463515&width=480",
+   "price": 15.99,
+   "was": 39.99,
+   "pct": 60,
+   "tier": "fire",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-1753652166714",
+   "title": "N/A Card Wallet - For iPhone 18",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/card-wallet",
+   "post": "https://www.mous.co/products/card-wallet",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/MagsafeCompatibleCardWalletBLK2-0-1.jpg?v=1788973008&width=480",
+   "price": 34.99,
+   "was": 49.99,
+   "pct": 30,
+   "tier": "good",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-6587573698618",
+   "title": "N/A Car Vent Mount",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/magsafe-compatible-car-vent-mount",
+   "post": "https://www.mous.co/products/magsafe-compatible-car-vent-mount",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/LIZZYVentPCPAsset.jpg?v=1781190702&width=480",
+   "price": 19.99,
+   "was": 39.99,
+   "pct": 50,
+   "tier": "good",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-6621251993658",
+   "title": "N/A iPad Case",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/ipad-case",
+   "post": "https://www.mous.co/products/ipad-case",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/products/iPad10.2_Case_4x4_Front_4aa13a2a-3968-427e-a8c8-d054e4a57abf.jpg?v=1765301489&width=480",
+   "price": 49.99,
+   "was": 79.99,
+   "pct": 38,
+   "tier": "good",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-6621252091962",
+   "title": "N/A iPad Air Case",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/ipad-air-case",
+   "post": "https://www.mous.co/products/ipad-air-case",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/products/1080x1080_FrontOn_iPadAir.jpg?v=1715339528&width=480",
+   "price": 69.99,
+   "was": 99.99,
+   "pct": 30,
+   "tier": "good",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-6621252157498",
+   "title": "N/A iPad Pro Case",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/ipad-pro-case",
+   "post": "https://www.mous.co/products/ipad-pro-case",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/products/iPad11_12__Case_4x4_Front_0c203b20-0a2f-4011-8502-01c48cab7940.jpg?v=1627983622&width=480",
+   "price": 53.99,
+   "was": 89.99,
+   "pct": 40,
+   "tier": "good",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-6729431056442",
+   "title": "N/A IntraLock\u00ae Bike Mount",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/intralock-bike-mount",
+   "post": "https://www.mous.co/products/intralock-bike-mount",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/products/1080x1080_BikeMount_Back_bdfd44eb-1917-4d68-a86f-7608be6bbda0.jpg?v=1698423022&width=480",
+   "price": 13.99,
+   "was": 27.99,
+   "pct": 50,
+   "tier": "good",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7023505670202",
+   "title": "N/A USB C to USB C Cable",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/usb-c-to-usb-c-charging-cable",
+   "post": "https://www.mous.co/products/usb-c-to-usb-c-charging-cable",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/products/GroovyC-CHeads1.5m_3e7b7db6-e5cb-44da-a55f-418dc126b82f.jpg?v=1677837851&width=480",
+   "price": 15.99,
+   "was": 29.99,
+   "pct": 47,
+   "tier": "good",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7319541547066",
+   "title": "N/A Matte Black Wireless Charging Pad",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/wireless-charging-pad-with-qi2-matte_black",
+   "post": "https://www.mous.co/products/wireless-charging-pad-with-qi2-matte_black",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/LOWMO_Single_Black_1_1.jpg?v=1722954964&width=480",
+   "price": 29.99,
+   "was": 49.99,
+   "pct": 40,
+   "tier": "good",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7361972994106",
+   "title": "N/A Sage Universal Sleeve",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/universal-laptop-sleeve-sage",
+   "post": "https://www.mous.co/products/universal-laptop-sleeve-sage",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/LEMMY_UniversalLaptopSleeve_Sage_Large_2000x2000_SleeveFront_dd641d66-d92d-4ab8-821c-975763342883.jpg?v=1732015030&width=480",
+   "price": 35.99,
+   "was": 54.99,
+   "pct": 35,
+   "tier": "good",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7368617623610",
+   "title": "N/A Marine Active Strap",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/active-apple-watch-strap-marine",
+   "post": "https://www.mous.co/products/active-apple-watch-strap-marine",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/ANDES_Watch_SE_Marine_Pers_Left_2000x2000_72ddf6ac-50e4-4e25-9452-91bc1176e67e.jpg?v=1734704934&width=480",
+   "price": 27.99,
+   "was": 54.99,
+   "pct": 49,
+   "tier": "good",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7368617590842",
+   "title": "N/A Stone Active Strap",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/active-apple-watch-strap-stone",
+   "post": "https://www.mous.co/products/active-apple-watch-strap-stone",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/ANDES_Watch_SE_Stone_Pers_Left_2000x2000_d9bee0ca-5097-469e-9fd1-09374668e3d4.jpg?v=1734704934&width=480",
+   "price": 27.99,
+   "was": 54.99,
+   "pct": 49,
+   "tier": "good",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7368617656378",
+   "title": "N/A Midnight Active Strap",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/active-apple-watch-strap-midnight",
+   "post": "https://www.mous.co/products/active-apple-watch-strap-midnight",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/ANDES_Watch_SE_Black_Pers_Left_2000x2000_3b7f8247-b5ea-42b4-888a-7ce8cfea8719.jpg?v=1734704932&width=480",
+   "price": 32.99,
+   "was": 54.99,
+   "pct": 40,
+   "tier": "good",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7368617689146",
+   "title": "N/A Tiger Orange Active Strap",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/active-apple-watch-strap-tiger-orange",
+   "post": "https://www.mous.co/products/active-apple-watch-strap-tiger-orange",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/ANDES_Watch_SE_Neutral_Pers_Left_2000x2000_55beab39-a7d9-4c69-8f66-962822f0951a.jpg?v=1734704934&width=480",
+   "price": 27.99,
+   "was": 54.99,
+   "pct": 49,
+   "tier": "good",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7437020004410",
+   "title": "N/A Super Thin Phone Case - Grey Tint",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/super-thin-lightweight-phone-case-grey-tint",
+   "post": "https://www.mous.co/products/super-thin-lightweight-phone-case-grey-tint",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/G25_Pixel_Pro_CASPA_Grey.jpg?v=1755523390&width=480",
+   "price": 19.99,
+   "was": 39.99,
+   "pct": 50,
+   "tier": "good",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7437020168250",
+   "title": "N/A Super Thin Phone Case - Hot Coral",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/super-thin-lightweight-phone-case-hot-coral",
+   "post": "https://www.mous.co/products/super-thin-lightweight-phone-case-hot-coral",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/G25PixelProSuperThinRed_5cf60d39-a137-40ec-a50e-1afe67ba4b28.jpg?v=1754496783&width=480",
+   "price": 16.99,
+   "was": 44.99,
+   "pct": 62,
+   "tier": "fire",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7445104132154",
+   "title": "N/A Limitless Phone Case - Sage",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/limitless-protective-phone-case-sage",
+   "post": "https://www.mous.co/products/limitless-protective-phone-case-sage",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i18_Limitless_PDP_Thumbnail_Sage.jpg?v=1788973457&width=480",
+   "price": 38.99,
+   "was": 69.99,
+   "pct": 44,
+   "tier": "good",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7445254078522",
+   "title": "N/A Clarity Phone Case - Stone Magsafe",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/clarity-protective-phone-case-magsafe-stone",
+   "post": "https://www.mous.co/products/clarity-protective-phone-case-magsafe-stone",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i18_Clarity_PDP_Thumbnail_Stone_Magsafe.jpg?v=1788973446&width=480",
+   "price": 42.99,
+   "was": 69.99,
+   "pct": 39,
+   "tier": "good",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7445507440698",
+   "title": "N/A Blue Light Screen Protector (2 Pack)",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/blue-light-screen-protector",
+   "post": "https://www.mous.co/products/blue-light-screen-protector",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/PDPProductCardAssetBlueLight_1a33ea3f-338a-4676-a4bc-4d9c100c818e.png?v=1757438398&width=480",
+   "price": 27.99,
+   "was": 39.99,
+   "pct": 30,
+   "tier": "good",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7503354069050",
+   "title": "N/A Protective Clear Phone Case with Camera Control Button - Clarity",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/protective-clear-phone-case-with-camera-control-button-clarity",
+   "post": "https://www.mous.co/products/protective-clear-phone-case-with-camera-control-button-clarity",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i16Pro-Clarity_3.0-Persp-Button_c52b7600-8c1b-4026-b454-8460bbe41b76.jpg?v=1770214795&width=480",
+   "price": 23.99,
+   "was": 59.99,
+   "pct": 60,
+   "tier": "fire",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7590356025402",
+   "title": "N/A Super Thin Phone Case - Flamingo",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/super-thin-phone-case-flamingo",
+   "post": "https://www.mous.co/products/super-thin-phone-case-flamingo",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/G26_Std_Superthin_Flamingo_Hero_4x4_Asset.jpg?v=1786464270&width=480",
+   "price": 29.99,
+   "was": 44.99,
+   "pct": 33,
+   "tier": "good",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7436554305594",
+   "title": "N/A Stone Protective Lid Backpack - Optimal",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/stone-protective-lid-backpack-optimal",
+   "post": "https://www.mous.co/products/stone-protective-lid-backpack-optimal",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/Kansas_Stone_Whitebackground_4x5_Optimised.jpg?v=1784813730&width=480",
+   "price": 202.99,
+   "was": 289.99,
+   "pct": 30,
+   "tier": "good",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7436554338362",
+   "title": "N/A Stone Protective Roll Top  - Optimal Backpack",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/stone-protective-rolltop-backpack",
+   "post": "https://www.mous.co/products/stone-protective-rolltop-backpack",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/ACME_Stone_PCP_Thumbnail.png?v=1795792639&width=480",
+   "price": 153.99,
+   "was": 219.99,
+   "pct": 30,
+   "tier": "good",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7445254045754",
+   "title": "N/A Card Wallet - Sage",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/magsafe-compatible-card-wallet-2-0-sage-green",
+   "post": "https://www.mous.co/products/magsafe-compatible-card-wallet-2-0-sage-green",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/SLAPPY_MagSafe_Sage_Wallet_PCP_Thumbnail.jpg?v=1789125392&width=480",
+   "price": 34.99,
+   "was": 49.99,
+   "pct": 30,
+   "tier": "good",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7488765722682",
+   "title": "N/A Stone Protective Zip Backpack - Day",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/stone-protective-zip-backpack-day",
+   "post": "https://www.mous.co/products/stone-protective-zip-backpack-day",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/PCP_Thumbnail_PINGU_Stone.jpg?v=1766578097&width=480",
+   "price": 99.99,
+   "was": 169.99,
+   "pct": 41,
+   "tier": "good",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7216819765306",
+   "title": "N/A Sage Flap Backpack - Day",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/day-backpack-sage",
+   "post": "https://www.mous.co/products/day-backpack-sage",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/YIPYIPSage.jpg?v=1749657719&width=480",
+   "price": 92.99,
+   "was": 154.99,
+   "pct": 40,
+   "tier": "good",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7472718512186",
+   "title": "N/A Marine Protective Lid Backpack - Optimal",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/marine-protective-lid-backpack-optimal",
+   "post": "https://www.mous.co/products/marine-protective-lid-backpack-optimal",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/Kansas_Marine_Whitebackground_4x5_Optimised.jpg?v=1784813714&width=480",
+   "price": 173.99,
+   "was": 289.99,
+   "pct": 40,
+   "tier": "good",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7021647429690",
+   "title": "N/A Green Phone Sling",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/phone-sling-green",
+   "post": "https://www.mous.co/products/phone-sling-green",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/products/Shiba_Product_Gallery_1080x1080_3.jpg?v=1677249885&width=480",
+   "price": 16.99,
+   "was": 24.99,
+   "pct": 32,
+   "tier": "good",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7671880024122",
+   "title": "N/A Super Thin+ Phone Case - Stone",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/super-thin-plus-phone-case-stone",
+   "post": "https://www.mous.co/products/super-thin-plus-phone-case-stone",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i18_Super_Thin_PDP_Thumbnail_Dark_Stone.jpg?v=1788973433&width=480",
+   "price": 27.99,
+   "was": 49.99,
+   "pct": 44,
+   "tier": "good",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7590356123706",
+   "title": "N/A Super Thin Phone Case - Moss",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/super-thin-phone-case-moss",
+   "post": "https://www.mous.co/products/super-thin-phone-case-moss",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/G26_Pro_Superthin_Olive_Hero_4x4_Asset.jpg?v=1786464273&width=480",
+   "price": 26.99,
+   "was": 54.99,
+   "pct": 51,
+   "tier": "good",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7671879958586",
+   "title": "N/A Super Thin+ Phone Case - Black",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/super-thin-plus-phone-case-black",
+   "post": "https://www.mous.co/products/super-thin-plus-phone-case-black",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i18_Super_Thin_PDP_Thumbnail_Black.jpg?v=1788973418&width=480",
+   "price": 32.99,
+   "was": 49.99,
+   "pct": 34,
+   "tier": "good",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7486999265338",
+   "title": "N/A Wireless Pixel Watch Charger  - Aramid Fibre",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/wireless-pixel-watch-charger-aramid-fibre",
+   "post": "https://www.mous.co/products/wireless-pixel-watch-charger-aramid-fibre",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/PixelWatchHeroAramid.jpg?v=1765982488&width=480",
+   "price": 32.99,
+   "was": 59.99,
+   "pct": 45,
+   "tier": "good",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7671879991354",
+   "title": "N/A Super Thin+ Phone Case - Marine",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/super-thin-plus-phone-case-marine",
+   "post": "https://www.mous.co/products/super-thin-plus-phone-case-marine",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i18_Super_Thin_PDP_Thumbnail_Marine.jpg?v=1788973424&width=480",
+   "price": 27.99,
+   "was": 49.99,
+   "pct": 44,
+   "tier": "good",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
+   "fromCatalog": true
+  },
+  {
+   "id": "sh-www.mous.co-7074553561146",
+   "title": "N/A Matte Black Wireless Apple Watch\u00ae Charger",
+   "brand": "N/A",
+   "store": "Mous",
+   "url": "https://www.mous.co/products/wireless-charger-apple-watch-matte_black",
+   "post": "https://www.mous.co/products/wireless-charger-apple-watch-matte_black",
+   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/AppleWatchHeroBlack.jpg?v=1765532684&width=480",
+   "price": 34.99,
+   "was": 49.99,
+   "pct": 30,
+   "tier": "good",
+   "cat": "accessories",
+   "priority": true,
+   "source": "Mous",
+   "sizes": [],
+   "returns": "30 days",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
+   "foundAt": "2026-12-25T05:49:50.209520+00:00",
+   "postedAt": "2026-12-25T05:49:50.209520+00:00",
    "fromCatalog": true
   },
   {
@@ -41,7 +1383,7 @@
    "source": "Dell",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-25T00:03:21.161170+00:00",
    "postedAt": "2026-12-25T00:03:21.161170+00:00",
    "fromCatalog": true
@@ -63,7 +1405,7 @@
    "source": "Dell",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-25T00:03:21.161170+00:00",
    "postedAt": "2026-12-25T00:03:21.161170+00:00",
    "fromCatalog": true
@@ -85,7 +1427,7 @@
    "source": "Dell",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-25T00:03:21.161170+00:00",
    "postedAt": "2026-12-25T00:03:21.161170+00:00",
    "fromCatalog": true
@@ -107,7 +1449,7 @@
    "source": "Dell",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-25T00:03:21.161170+00:00",
    "postedAt": "2026-12-25T00:03:21.161170+00:00",
    "fromCatalog": true
@@ -129,7 +1471,7 @@
    "source": "Dell",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-25T00:03:21.161170+00:00",
    "postedAt": "2026-12-25T00:03:21.161170+00:00",
    "fromCatalog": true
@@ -151,7 +1493,7 @@
    "source": "Dell",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-25T00:03:21.161170+00:00",
    "postedAt": "2026-12-25T00:03:21.161170+00:00",
    "fromCatalog": true
@@ -173,7 +1515,7 @@
    "source": "Dell",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-25T00:03:21.161170+00:00",
    "postedAt": "2026-12-25T00:03:21.161170+00:00",
    "fromCatalog": true
@@ -195,7 +1537,7 @@
    "source": "Dell",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-25T00:03:21.161170+00:00",
    "postedAt": "2026-12-25T00:03:21.161170+00:00",
    "fromCatalog": true
@@ -217,7 +1559,7 @@
    "source": "Dell",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-25T00:03:21.161170+00:00",
    "postedAt": "2026-12-25T00:03:21.161170+00:00",
    "fromCatalog": true
@@ -239,7 +1581,7 @@
    "source": "Dell",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-25T00:03:21.161170+00:00",
    "postedAt": "2026-12-25T00:03:21.161170+00:00",
    "fromCatalog": true
@@ -261,7 +1603,7 @@
    "source": "Dell",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-25T00:03:21.161170+00:00",
    "postedAt": "2026-12-25T00:03:21.161170+00:00",
    "fromCatalog": true
@@ -283,7 +1625,7 @@
    "source": "Dell",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-25T00:03:21.161170+00:00",
    "postedAt": "2026-12-25T00:03:21.161170+00:00",
    "fromCatalog": true
@@ -305,7 +1647,7 @@
    "source": "Dell",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-25T00:03:21.161170+00:00",
    "postedAt": "2026-12-25T00:03:21.161170+00:00",
    "fromCatalog": true
@@ -327,7 +1669,7 @@
    "source": "Dell",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-25T00:03:21.161170+00:00",
    "postedAt": "2026-12-25T00:03:21.161170+00:00",
    "fromCatalog": true
@@ -349,7 +1691,7 @@
    "source": "Dell",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-25T00:03:21.161170+00:00",
    "postedAt": "2026-12-25T00:03:21.161170+00:00",
    "fromCatalog": true
@@ -371,7 +1713,7 @@
    "source": "Dell",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-25T00:03:21.161170+00:00",
    "postedAt": "2026-12-25T00:03:21.161170+00:00",
    "fromCatalog": true
@@ -393,7 +1735,7 @@
    "source": "Dell",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-25T00:03:21.161170+00:00",
    "postedAt": "2026-12-25T00:03:21.161170+00:00",
    "fromCatalog": true
@@ -415,7 +1757,7 @@
    "source": "Dell",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-25T00:03:21.161170+00:00",
    "postedAt": "2026-12-25T00:03:21.161170+00:00",
    "fromCatalog": true
@@ -437,7 +1779,7 @@
    "source": "Dell",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-25T00:03:21.161170+00:00",
    "postedAt": "2026-12-25T00:03:21.161170+00:00",
    "fromCatalog": true
@@ -459,7 +1801,7 @@
    "source": "Dell",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-25T00:03:21.161170+00:00",
    "postedAt": "2026-12-25T00:03:21.161170+00:00",
    "fromCatalog": true
@@ -481,7 +1823,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-24T19:58:46.651482+00:00",
    "postedAt": "2026-12-24T19:58:46.651482+00:00",
    "fromCatalog": true
@@ -503,7 +1845,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-23T20:03:25.975763+00:00",
    "postedAt": "2026-12-23T20:03:25.975763+00:00",
    "fromCatalog": true
@@ -525,7 +1867,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-23T20:03:25.975763+00:00",
    "postedAt": "2026-12-23T20:03:25.975763+00:00",
    "fromCatalog": true
@@ -547,7 +1889,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-23T20:03:25.975763+00:00",
    "postedAt": "2026-12-23T20:03:25.975763+00:00",
    "fromCatalog": true
@@ -569,7 +1911,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-23T14:22:16.162734+00:00",
    "postedAt": "2026-12-23T14:22:16.162734+00:00",
    "fromCatalog": true
@@ -591,7 +1933,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-23T14:22:16.162734+00:00",
    "postedAt": "2026-12-23T14:22:16.162734+00:00",
    "fromCatalog": true
@@ -613,7 +1955,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-23T14:22:16.162734+00:00",
    "postedAt": "2026-12-23T14:22:16.162734+00:00",
    "fromCatalog": true
@@ -635,7 +1977,7 @@
    "source": "JLab",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-23T06:38:09.845712+00:00",
    "postedAt": "2026-12-23T06:38:09.845712+00:00",
    "fromCatalog": true
@@ -657,7 +1999,7 @@
    "source": "JLab",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-23T06:38:09.845712+00:00",
    "postedAt": "2026-12-23T06:38:09.845712+00:00",
    "fromCatalog": true
@@ -679,7 +2021,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-23T00:45:02.808664+00:00",
    "postedAt": "2026-12-23T00:45:02.808664+00:00",
    "fromCatalog": true
@@ -704,7 +2046,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -729,7 +2071,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -754,7 +2096,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -779,7 +2121,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -804,7 +2146,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -829,7 +2171,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -854,7 +2196,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -879,7 +2221,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -904,7 +2246,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -929,7 +2271,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -954,7 +2296,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -979,7 +2321,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -1004,7 +2346,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -1028,7 +2370,7 @@
     "OS"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -1053,7 +2395,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -1077,7 +2419,7 @@
     "OS"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -1102,7 +2444,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -1126,7 +2468,7 @@
     "OS"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -1150,7 +2492,7 @@
     "OS"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -1174,7 +2516,7 @@
     "OS"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -1199,7 +2541,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -1223,7 +2565,7 @@
     "OS"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -1247,7 +2589,7 @@
     "OS"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -1272,7 +2614,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -1297,7 +2639,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -1322,7 +2664,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -1347,7 +2689,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -1372,7 +2714,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -1397,7 +2739,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -1422,7 +2764,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -1446,7 +2788,7 @@
     "S"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -1471,7 +2813,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -1496,7 +2838,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -1520,7 +2862,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -1544,7 +2886,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -1569,7 +2911,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -1593,7 +2935,7 @@
     "S"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -1618,7 +2960,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -1643,7 +2985,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -1667,7 +3009,7 @@
     "S"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -1689,7 +3031,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-22T14:45:29.656989+00:00",
    "postedAt": "2026-12-22T14:45:29.656989+00:00",
    "fromCatalog": true
@@ -1711,7 +3053,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-20T10:49:00.322977+00:00",
    "postedAt": "2026-12-20T10:49:00.322977+00:00",
    "fromCatalog": true
@@ -1733,7 +3075,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-19T08:36:59.860806+00:00",
    "postedAt": "2026-12-19T08:36:59.860806+00:00",
    "fromCatalog": true
@@ -1755,7 +3097,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-19T08:36:59.860806+00:00",
    "postedAt": "2026-12-19T08:36:59.860806+00:00",
    "fromCatalog": true
@@ -1777,7 +3119,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-19T08:36:59.860806+00:00",
    "postedAt": "2026-12-19T08:36:59.860806+00:00",
    "fromCatalog": true
@@ -1799,7 +3141,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-19T08:36:59.860806+00:00",
    "postedAt": "2026-12-19T08:36:59.860806+00:00",
    "fromCatalog": true
@@ -1823,7 +3165,7 @@
     "One Size"
    ],
    "returns": "14-28 days (not final sale)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-18T23:34:02.705941+00:00",
    "postedAt": "2026-12-18T23:34:02.705941+00:00",
    "fromCatalog": true
@@ -1845,7 +3187,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-18T08:51:25.044160+00:00",
    "postedAt": "2026-12-18T08:51:25.044160+00:00",
    "fromCatalog": true
@@ -1867,7 +3209,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-18T02:41:16.620424+00:00",
    "postedAt": "2026-12-18T02:41:16.620424+00:00",
    "fromCatalog": true
@@ -1892,7 +3234,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-17T23:32:21.869593+00:00",
    "postedAt": "2026-12-17T23:32:21.869593+00:00",
    "fromCatalog": true
@@ -1916,7 +3258,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-17T19:59:59.016000+00:00",
    "postedAt": "2026-12-17T19:59:59.016000+00:00",
    "fromCatalog": true
@@ -1941,7 +3283,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-17T19:59:59.016000+00:00",
    "postedAt": "2026-12-17T19:59:59.016000+00:00",
    "fromCatalog": true
@@ -1963,7 +3305,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-17T19:59:59.016000+00:00",
    "postedAt": "2026-12-17T19:59:59.016000+00:00",
    "fromCatalog": true
@@ -1985,7 +3327,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-17T15:41:26.590328+00:00",
    "postedAt": "2026-12-17T15:41:26.590328+00:00",
    "fromCatalog": true
@@ -2007,7 +3349,7 @@
    "source": "JLab",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-17T02:44:29.407850+00:00",
    "postedAt": "2026-12-17T02:44:29.407850+00:00",
    "fromCatalog": true
@@ -2029,7 +3371,7 @@
    "source": "JLab",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-17T02:44:29.407850+00:00",
    "postedAt": "2026-12-17T02:44:29.407850+00:00",
    "fromCatalog": true
@@ -2051,7 +3393,7 @@
    "source": "JLab",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-17T02:44:29.407850+00:00",
    "postedAt": "2026-12-17T02:44:29.407850+00:00",
    "fromCatalog": true
@@ -2075,7 +3417,7 @@
     "11"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-16T22:29:46.165744+00:00",
    "postedAt": "2026-12-16T22:29:46.165744+00:00",
    "fromCatalog": true
@@ -2099,7 +3441,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-16T22:29:46.165744+00:00",
    "postedAt": "2026-12-16T22:29:46.165744+00:00",
    "fromCatalog": true
@@ -2124,7 +3466,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-16T22:29:46.165744+00:00",
    "postedAt": "2026-12-16T22:29:46.165744+00:00",
    "fromCatalog": true
@@ -2148,7 +3490,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-16T22:29:46.165744+00:00",
    "postedAt": "2026-12-16T22:29:46.165744+00:00",
    "fromCatalog": true
@@ -2170,7 +3512,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-16T22:29:46.165744+00:00",
    "postedAt": "2026-12-16T22:29:46.165744+00:00",
    "fromCatalog": true
@@ -2192,7 +3534,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-16T22:29:46.165744+00:00",
    "postedAt": "2026-12-16T22:29:46.165744+00:00",
    "fromCatalog": true
@@ -2214,7 +3556,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-16T14:53:31.523404+00:00",
    "postedAt": "2026-12-16T14:53:31.523404+00:00",
    "fromCatalog": true
@@ -2236,7 +3578,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-16T14:53:31.523404+00:00",
    "postedAt": "2026-12-16T14:53:31.523404+00:00",
    "fromCatalog": true
@@ -2258,7 +3600,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-15T07:59:00.476837+00:00",
    "postedAt": "2026-12-15T07:59:00.476837+00:00",
    "fromCatalog": true
@@ -2280,7 +3622,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-12T03:00:13.669877+00:00",
    "postedAt": "2026-12-12T03:00:13.669877+00:00",
    "fromCatalog": true
@@ -2302,7 +3644,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-12T03:00:13.669877+00:00",
    "postedAt": "2026-12-12T03:00:13.669877+00:00",
    "fromCatalog": true
@@ -2324,7 +3666,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-12T03:00:13.669877+00:00",
    "postedAt": "2026-12-12T03:00:13.669877+00:00",
    "fromCatalog": true
@@ -2346,7 +3688,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-12T03:00:13.669877+00:00",
    "postedAt": "2026-12-12T03:00:13.669877+00:00",
    "fromCatalog": true
@@ -2368,7 +3710,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-12T03:00:13.669877+00:00",
    "postedAt": "2026-12-12T03:00:13.669877+00:00",
    "fromCatalog": true
@@ -2390,7 +3732,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-12T03:00:13.669877+00:00",
    "postedAt": "2026-12-12T03:00:13.669877+00:00",
    "fromCatalog": true
@@ -2412,7 +3754,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-12T03:00:13.669877+00:00",
    "postedAt": "2026-12-12T03:00:13.669877+00:00",
    "fromCatalog": true
@@ -2434,7 +3776,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-12T03:00:13.669877+00:00",
    "postedAt": "2026-12-12T03:00:13.669877+00:00",
    "fromCatalog": true
@@ -2456,7 +3798,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-12T03:00:13.669877+00:00",
    "postedAt": "2026-12-12T03:00:13.669877+00:00",
    "fromCatalog": true
@@ -2478,7 +3820,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-12T03:00:13.669877+00:00",
    "postedAt": "2026-12-12T03:00:13.669877+00:00",
    "fromCatalog": true
@@ -2500,7 +3842,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-12T03:00:13.669877+00:00",
    "postedAt": "2026-12-12T03:00:13.669877+00:00",
    "fromCatalog": true
@@ -2522,7 +3864,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-12T03:00:13.669877+00:00",
    "postedAt": "2026-12-12T03:00:13.669877+00:00",
    "fromCatalog": true
@@ -2546,7 +3888,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -2571,7 +3913,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -2596,7 +3938,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -2621,7 +3963,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -2645,7 +3987,7 @@
     "S"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -2669,7 +4011,7 @@
     "S"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -2693,7 +4035,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -2717,7 +4059,7 @@
     "S"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -2742,7 +4084,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -2767,7 +4109,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -2791,7 +4133,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -2815,7 +4157,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -2840,7 +4182,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -2865,7 +4207,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -2890,7 +4232,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -2915,7 +4257,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -2940,7 +4282,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -2964,7 +4306,7 @@
     "S"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -2988,7 +4330,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -3013,7 +4355,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -3037,7 +4379,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -3062,7 +4404,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -3087,7 +4429,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -3112,7 +4454,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -3137,7 +4479,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -3161,7 +4503,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -3185,7 +4527,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -3209,7 +4551,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -3234,7 +4576,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -3259,7 +4601,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -3284,7 +4626,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -3308,7 +4650,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -3332,7 +4674,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -3356,7 +4698,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -3381,7 +4723,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -3405,7 +4747,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -3429,7 +4771,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -3454,7 +4796,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -3478,7 +4820,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -3502,7 +4844,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -3526,7 +4868,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -3551,7 +4893,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -3576,7 +4918,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -3601,7 +4943,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -3626,7 +4968,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -3650,7 +4992,7 @@
     "S"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-10T19:38:39.743674+00:00",
    "postedAt": "2026-12-10T19:38:39.743674+00:00",
    "fromCatalog": true
@@ -3672,7 +5014,7 @@
    "source": "JLab",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-09T19:42:36.147316+00:00",
    "postedAt": "2026-12-09T19:42:36.147316+00:00",
    "fromCatalog": true
@@ -3694,7 +5036,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-08T21:27:38.673033+00:00",
    "postedAt": "2026-12-08T21:27:38.673033+00:00",
    "fromCatalog": true
@@ -3718,7 +5060,7 @@
     "S"
    ],
    "returns": "14-28 days (not final sale)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-08T09:45:36.035499+00:00",
    "postedAt": "2026-12-08T09:45:36.035499+00:00",
    "fromCatalog": true
@@ -3743,7 +5085,7 @@
     "M"
    ],
    "returns": "14-28 days (not final sale)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-08T09:45:36.035499+00:00",
    "postedAt": "2026-12-08T09:45:36.035499+00:00",
    "fromCatalog": true
@@ -3767,7 +5109,7 @@
     "S"
    ],
    "returns": "14-28 days (not final sale)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-08T09:45:36.035499+00:00",
    "postedAt": "2026-12-08T09:45:36.035499+00:00",
    "fromCatalog": true
@@ -3792,7 +5134,7 @@
     "M"
    ],
    "returns": "14-28 days (not final sale)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-08T09:45:36.035499+00:00",
    "postedAt": "2026-12-08T09:45:36.035499+00:00",
    "fromCatalog": true
@@ -3816,7 +5158,7 @@
     "44"
    ],
    "returns": "14-28 days (not final sale)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-08T09:45:36.035499+00:00",
    "postedAt": "2026-12-08T09:45:36.035499+00:00",
    "fromCatalog": true
@@ -3840,7 +5182,7 @@
     "M"
    ],
    "returns": "14-28 days (not final sale)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-08T09:45:36.035499+00:00",
    "postedAt": "2026-12-08T09:45:36.035499+00:00",
    "fromCatalog": true
@@ -3862,7 +5204,7 @@
    "source": "JLab",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-08T01:44:33.197190+00:00",
    "postedAt": "2026-12-08T01:44:33.197190+00:00",
    "fromCatalog": true
@@ -3884,7 +5226,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-07T22:09:36.424814+00:00",
    "postedAt": "2026-12-07T22:09:36.424814+00:00",
    "fromCatalog": true
@@ -3906,7 +5248,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-07T17:32:49.837495+00:00",
    "postedAt": "2026-12-07T17:32:49.837495+00:00",
    "fromCatalog": true
@@ -3928,97 +5270,9 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-07T17:32:49.837495+00:00",
    "postedAt": "2026-12-07T17:32:49.837495+00:00",
-   "fromCatalog": true
-  },
-  {
-   "id": "sh-www.mous.co-7361972961338",
-   "title": "N/A Stone Universal Sleeve",
-   "brand": "N/A",
-   "store": "Mous",
-   "url": "https://www.mous.co/products/universal-laptop-sleeve-stone",
-   "post": "https://www.mous.co/products/universal-laptop-sleeve-stone",
-   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/LEMMY_UniversalLaptopSleeve_Stone_Large_2000x2000_SleeveFront_d3dd3c57-96b5-4d84-9ee6-ef10e5c394a3.jpg?v=1732015030&width=480",
-   "price": 34.99,
-   "was": 54.99,
-   "pct": 36,
-   "tier": "good",
-   "cat": "accessories",
-   "priority": true,
-   "source": "Mous",
-   "sizes": [],
-   "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
-   "foundAt": "2026-12-07T11:40:48.927215+00:00",
-   "postedAt": "2026-12-07T11:40:48.927215+00:00",
-   "fromCatalog": true
-  },
-  {
-   "id": "sh-www.mous.co-7436554305594",
-   "title": "N/A Stone Protective Lid Backpack - Optimal",
-   "brand": "N/A",
-   "store": "Mous",
-   "url": "https://www.mous.co/products/stone-protective-lid-backpack-optimal",
-   "post": "https://www.mous.co/products/stone-protective-lid-backpack-optimal",
-   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/Kansas_Stone_Whitebackground_4x5_Optimised.jpg?v=1784813730&width=480",
-   "price": 199.99,
-   "was": 289.99,
-   "pct": 31,
-   "tier": "good",
-   "cat": "accessories",
-   "priority": true,
-   "source": "Mous",
-   "sizes": [],
-   "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
-   "foundAt": "2026-12-07T10:38:14.833682+00:00",
-   "postedAt": "2026-12-07T10:38:14.833682+00:00",
-   "fromCatalog": true
-  },
-  {
-   "id": "sh-www.mous.co-7057032282170",
-   "title": "N/A Super Thin Phone Case - Black",
-   "brand": "N/A",
-   "store": "Mous",
-   "url": "https://www.mous.co/products/super-thin-magsafe-compatible-phone-case-black",
-   "post": "https://www.mous.co/products/super-thin-magsafe-compatible-phone-case-black",
-   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i18_Super_Thin_PDP_Thumbnail_Black.jpg?v=1788973418&width=480",
-   "price": 17.99,
-   "was": 54.99,
-   "pct": 67,
-   "tier": "fire",
-   "cat": "accessories",
-   "priority": true,
-   "source": "Mous",
-   "sizes": [],
-   "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
-   "foundAt": "2026-12-07T09:11:58.823048+00:00",
-   "postedAt": "2026-12-07T09:11:58.823048+00:00",
-   "fromCatalog": true
-  },
-  {
-   "id": "sh-www.mous.co-7057032314938",
-   "title": "N/A Ultra Thin Phone Case - Aramid Fibre",
-   "brand": "N/A",
-   "store": "Mous",
-   "url": "https://www.mous.co/products/ultra-thin-magsafe-compatible-phone-case-aramid_fibre",
-   "post": "https://www.mous.co/products/ultra-thin-magsafe-compatible-phone-case-aramid_fibre",
-   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i18Pro_Weave_PDP_Thumbnail_Silver.jpg?v=1788973403&width=480",
-   "price": 42.99,
-   "was": 64.99,
-   "pct": 34,
-   "tier": "good",
-   "cat": "accessories",
-   "priority": true,
-   "source": "Mous",
-   "sizes": [],
-   "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
-   "foundAt": "2026-12-07T09:11:58.823048+00:00",
-   "postedAt": "2026-12-07T09:11:58.823048+00:00",
    "fromCatalog": true
   },
   {
@@ -4038,29 +5292,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
-   "foundAt": "2026-12-07T09:11:58.823048+00:00",
-   "postedAt": "2026-12-07T09:11:58.823048+00:00",
-   "fromCatalog": true
-  },
-  {
-   "id": "sh-www.mous.co-2514525552698",
-   "title": "N/A TPU Screen Protector (2 Pack)",
-   "brand": "N/A",
-   "store": "Mous",
-   "url": "https://www.mous.co/products/tpu-screen-protector-1",
-   "post": "https://www.mous.co/products/tpu-screen-protector-1",
-   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/products/Lim-3-i19-6.1---screen-protect.153-1080_5ac09462-951e-4c48-ad38-6449b13d060e.jpg?v=1607083307&width=480",
-   "price": 4.99,
-   "was": 9.99,
-   "pct": 50,
-   "tier": "good",
-   "cat": "accessories",
-   "priority": true,
-   "source": "Mous",
-   "sizes": [],
-   "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-07T09:11:58.823048+00:00",
    "postedAt": "2026-12-07T09:11:58.823048+00:00",
    "fromCatalog": true
@@ -4082,29 +5314,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
-   "foundAt": "2026-12-07T09:11:58.823048+00:00",
-   "postedAt": "2026-12-07T09:11:58.823048+00:00",
-   "fromCatalog": true
-  },
-  {
-   "id": "sh-www.mous.co-7321690701882",
-   "title": "N/A Super Thin Phone Case - Warm Taupe",
-   "brand": "N/A",
-   "store": "Mous",
-   "url": "https://www.mous.co/products/super-thin-pixel-magsafe-compatible-phone-case-warm_taupe",
-   "post": "https://www.mous.co/products/super-thin-pixel-magsafe-compatible-phone-case-warm_taupe",
-   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/Pixel_9_Pro_Super_Thin_Mushroom_Perspective_f46f8afc-9554-4f27-93d9-9e1d053a3a41.jpg?v=1765463244&width=480",
-   "price": 19.99,
-   "was": 39.99,
-   "pct": 50,
-   "tier": "good",
-   "cat": "accessories",
-   "priority": true,
-   "source": "Mous",
-   "sizes": [],
-   "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-07T09:11:58.823048+00:00",
    "postedAt": "2026-12-07T09:11:58.823048+00:00",
    "fromCatalog": true
@@ -4126,7 +5336,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-07T09:11:58.823048+00:00",
    "postedAt": "2026-12-07T09:11:58.823048+00:00",
    "fromCatalog": true
@@ -4148,51 +5358,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
-   "foundAt": "2026-12-07T09:11:58.823048+00:00",
-   "postedAt": "2026-12-07T09:11:58.823048+00:00",
-   "fromCatalog": true
-  },
-  {
-   "id": "sh-www.mous.co-7338046062650",
-   "title": "N/A Super Thin Phone Case - Clear",
-   "brand": "N/A",
-   "store": "Mous",
-   "url": "https://www.mous.co/products/super-thin_phone_case-clear",
-   "post": "https://www.mous.co/products/super-thin_phone_case-clear",
-   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i17_Air_Product_Gallery_Superthin_Clear_Collection_Page.jpg?v=1765463146&width=480",
-   "price": 17.99,
-   "was": 39.99,
-   "pct": 55,
-   "tier": "good",
-   "cat": "accessories",
-   "priority": true,
-   "source": "Mous",
-   "sizes": [],
-   "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
-   "foundAt": "2026-12-07T09:11:58.823048+00:00",
-   "postedAt": "2026-12-07T09:11:58.823048+00:00",
-   "fromCatalog": true
-  },
-  {
-   "id": "sh-www.mous.co-7338045734970",
-   "title": "N/A Limitless Phone Case - Light Stone",
-   "brand": "N/A",
-   "store": "Mous",
-   "url": "https://www.mous.co/products/limitless-magnetic-protective-phone-case-light-stone",
-   "post": "https://www.mous.co/products/limitless-magnetic-protective-phone-case-light-stone",
-   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i17-Pro-Product-Gallery-Stone-Collection-Page.jpg?v=1772042598&width=480",
-   "price": 34.99,
-   "was": 69.99,
-   "pct": 50,
-   "tier": "good",
-   "cat": "accessories",
-   "priority": true,
-   "source": "Mous",
-   "sizes": [],
-   "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-07T09:11:58.823048+00:00",
    "postedAt": "2026-12-07T09:11:58.823048+00:00",
    "fromCatalog": true
@@ -4214,95 +5380,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
-   "foundAt": "2026-12-07T09:11:58.823048+00:00",
-   "postedAt": "2026-12-07T09:11:58.823048+00:00",
-   "fromCatalog": true
-  },
-  {
-   "id": "sh-www.mous.co-7338044915770",
-   "title": "N/A Limitless Phone Case - Marine",
-   "brand": "N/A",
-   "store": "Mous",
-   "url": "https://www.mous.co/products/limitless-magnetic-protective-phone-case-marine",
-   "post": "https://www.mous.co/products/limitless-magnetic-protective-phone-case-marine",
-   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i18_Limitless_PDP_Thumbnail_Marine.jpg?v=1788973404&width=480",
-   "price": 34.99,
-   "was": 69.99,
-   "pct": 50,
-   "tier": "good",
-   "cat": "accessories",
-   "priority": true,
-   "source": "Mous",
-   "sizes": [],
-   "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
-   "foundAt": "2026-12-07T09:11:58.823048+00:00",
-   "postedAt": "2026-12-07T09:11:58.823048+00:00",
-   "fromCatalog": true
-  },
-  {
-   "id": "sh-www.mous.co-7319541547066",
-   "title": "N/A Matte Black Wireless Charging Pad",
-   "brand": "N/A",
-   "store": "Mous",
-   "url": "https://www.mous.co/products/wireless-charging-pad-with-qi2-matte_black",
-   "post": "https://www.mous.co/products/wireless-charging-pad-with-qi2-matte_black",
-   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/LOWMO_Single_Black_1_1.jpg?v=1722954964&width=480",
-   "price": 32.99,
-   "was": 49.99,
-   "pct": 34,
-   "tier": "good",
-   "cat": "accessories",
-   "priority": true,
-   "source": "Mous",
-   "sizes": [],
-   "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
-   "foundAt": "2026-12-07T09:11:58.823048+00:00",
-   "postedAt": "2026-12-07T09:11:58.823048+00:00",
-   "fromCatalog": true
-  },
-  {
-   "id": "sh-www.mous.co-7437020168250",
-   "title": "N/A Super Thin Phone Case - Hot Coral",
-   "brand": "N/A",
-   "store": "Mous",
-   "url": "https://www.mous.co/products/super-thin-lightweight-phone-case-hot-coral",
-   "post": "https://www.mous.co/products/super-thin-lightweight-phone-case-hot-coral",
-   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/G25PixelProSuperThinRed_5cf60d39-a137-40ec-a50e-1afe67ba4b28.jpg?v=1754496783&width=480",
-   "price": 17.99,
-   "was": 34.99,
-   "pct": 49,
-   "tier": "good",
-   "cat": "accessories",
-   "priority": true,
-   "source": "Mous",
-   "sizes": [],
-   "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
-   "foundAt": "2026-12-07T09:11:58.823048+00:00",
-   "postedAt": "2026-12-07T09:11:58.823048+00:00",
-   "fromCatalog": true
-  },
-  {
-   "id": "sh-www.mous.co-7503354069050",
-   "title": "N/A Protective Clear Phone Case with Camera Control Button - Clarity",
-   "brand": "N/A",
-   "store": "Mous",
-   "url": "https://www.mous.co/products/protective-clear-phone-case-with-camera-control-button-clarity",
-   "post": "https://www.mous.co/products/protective-clear-phone-case-with-camera-control-button-clarity",
-   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i16Pro-Clarity_3.0-Persp-Button_c52b7600-8c1b-4026-b454-8460bbe41b76.jpg?v=1770214795&width=480",
-   "price": 32.99,
-   "was": 59.99,
-   "pct": 45,
-   "tier": "good",
-   "cat": "accessories",
-   "priority": true,
-   "source": "Mous",
-   "sizes": [],
-   "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-07T09:11:58.823048+00:00",
    "postedAt": "2026-12-07T09:11:58.823048+00:00",
    "fromCatalog": true
@@ -4324,7 +5402,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-07T07:38:26.408259+00:00",
    "postedAt": "2026-12-07T07:38:26.408259+00:00",
    "fromCatalog": true
@@ -4346,7 +5424,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-07T07:38:26.408259+00:00",
    "postedAt": "2026-12-07T07:38:26.408259+00:00",
    "fromCatalog": true
@@ -4368,7 +5446,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-06T01:58:43.696164+00:00",
    "postedAt": "2026-12-06T01:58:43.696164+00:00",
    "fromCatalog": true
@@ -4390,7 +5468,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-05T07:59:41.326780+00:00",
    "postedAt": "2026-12-05T07:59:41.326780+00:00",
    "fromCatalog": true
@@ -4412,7 +5490,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-05T07:59:41.326780+00:00",
    "postedAt": "2026-12-05T07:59:41.326780+00:00",
    "fromCatalog": true
@@ -4434,7 +5512,7 @@
    "source": "Our Place",
    "sizes": [],
    "returns": "100 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-12-01T07:19:18.209602+00:00",
    "postedAt": "2026-12-01T07:19:18.209602+00:00",
    "fromCatalog": true
@@ -4456,7 +5534,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-30T18:35:30.085052+00:00",
    "postedAt": "2026-11-30T18:35:30.085052+00:00",
    "fromCatalog": true
@@ -4480,7 +5558,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -4505,7 +5583,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -4530,7 +5608,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -4554,7 +5632,7 @@
     "S"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -4579,7 +5657,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -4604,7 +5682,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -4629,7 +5707,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -4653,7 +5731,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -4678,7 +5756,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -4703,7 +5781,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -4728,7 +5806,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -4753,7 +5831,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -4777,7 +5855,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -4802,7 +5880,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -4826,7 +5904,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -4851,7 +5929,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -4875,7 +5953,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -4899,7 +5977,7 @@
     "S"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -4923,7 +6001,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -4947,7 +6025,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -4971,7 +6049,7 @@
     "S"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -4996,7 +6074,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5021,7 +6099,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5045,7 +6123,7 @@
     "S"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5070,7 +6148,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5095,7 +6173,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5119,7 +6197,7 @@
     "S"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5144,7 +6222,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5168,7 +6246,7 @@
     "S"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5193,7 +6271,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5217,7 +6295,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5241,7 +6319,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5265,7 +6343,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5289,7 +6367,7 @@
     "S"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5313,7 +6391,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5337,7 +6415,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5361,7 +6439,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5385,7 +6463,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5409,7 +6487,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5433,7 +6511,7 @@
     "S"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5457,7 +6535,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5482,7 +6560,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5506,7 +6584,7 @@
     "S"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5530,7 +6608,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5554,7 +6632,7 @@
     "S"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5579,7 +6657,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5603,7 +6681,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5628,7 +6706,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5652,7 +6730,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5676,7 +6754,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5700,7 +6778,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5724,7 +6802,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5748,7 +6826,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5772,7 +6850,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5796,7 +6874,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5820,7 +6898,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5845,7 +6923,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-27T17:09:23.823789+00:00",
    "postedAt": "2026-11-27T17:09:23.823789+00:00",
    "fromCatalog": true
@@ -5867,31 +6945,9 @@
    "source": "Our Place",
    "sizes": [],
    "returns": "100 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-26T17:20:09.950791+00:00",
    "postedAt": "2026-11-26T17:20:09.950791+00:00",
-   "fromCatalog": true
-  },
-  {
-   "id": "sh-www.mous.co-7338043670586",
-   "title": "N/A Limitless Phone Case - Aramid Fibre",
-   "brand": "N/A",
-   "store": "Mous",
-   "url": "https://www.mous.co/products/limitless-magnetic-compatible-phone-case-aramid_fibre",
-   "post": "https://www.mous.co/products/limitless-magnetic-compatible-phone-case-aramid_fibre",
-   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i18_Limitless_PDP_Thumbnail_Aramid.jpg?v=1788973441&width=480",
-   "price": 26.99,
-   "was": 84.99,
-   "pct": 68,
-   "tier": "fire",
-   "cat": "accessories",
-   "priority": true,
-   "source": "Mous",
-   "sizes": [],
-   "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
-   "foundAt": "2026-11-25T12:57:58.127395+00:00",
-   "postedAt": "2026-11-25T12:57:58.127395+00:00",
    "fromCatalog": true
   },
   {
@@ -5911,95 +6967,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
-   "foundAt": "2026-11-25T12:57:58.127395+00:00",
-   "postedAt": "2026-11-25T12:57:58.127395+00:00",
-   "fromCatalog": true
-  },
-  {
-   "id": "sh-www.mous.co-7338044424250",
-   "title": "N/A Limitless Phone Case - Black Leather",
-   "brand": "N/A",
-   "store": "Mous",
-   "url": "https://www.mous.co/products/limitless-magnetic-compatible-phone-case-black-leather",
-   "post": "https://www.mous.co/products/limitless-magnetic-compatible-phone-case-black-leather",
-   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i18_Limitless_PDP_Thumbnail_Leather.jpg?v=1788973441&width=480",
-   "price": 29.99,
-   "was": 84.99,
-   "pct": 65,
-   "tier": "fire",
-   "cat": "accessories",
-   "priority": true,
-   "source": "Mous",
-   "sizes": [],
-   "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
-   "foundAt": "2026-11-25T12:57:58.127395+00:00",
-   "postedAt": "2026-11-25T12:57:58.127395+00:00",
-   "fromCatalog": true
-  },
-  {
-   "id": "sh-www.mous.co-7338044194874",
-   "title": "N/A Limitless Phone Case - Bamboo",
-   "brand": "N/A",
-   "store": "Mous",
-   "url": "https://www.mous.co/products/limitless-magnetic-compatible-phone-case-bamboo",
-   "post": "https://www.mous.co/products/limitless-magnetic-compatible-phone-case-bamboo",
-   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i17_Pro_Product_Gallery_Bamboo_Collection_Page_Silver.jpg?v=1765463423&width=480",
-   "price": 29.99,
-   "was": 74.99,
-   "pct": 60,
-   "tier": "fire",
-   "cat": "accessories",
-   "priority": true,
-   "source": "Mous",
-   "sizes": [],
-   "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
-   "foundAt": "2026-11-25T12:57:58.127395+00:00",
-   "postedAt": "2026-11-25T12:57:58.127395+00:00",
-   "fromCatalog": true
-  },
-  {
-   "id": "sh-www.mous.co-7338043932730",
-   "title": "N/A Clarity Phone Case - Clear Magsafe",
-   "brand": "N/A",
-   "store": "Mous",
-   "url": "https://www.mous.co/products/protective-clear-phone-case-magnetic-clarity",
-   "post": "https://www.mous.co/products/protective-clear-phone-case-magnetic-clarity",
-   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i18_Clarity_PDP_Thumbnail_Black_Magsafe.jpg?v=1788973421&width=480",
-   "price": 17.99,
-   "was": 69.99,
-   "pct": 74,
-   "tier": "fire",
-   "cat": "accessories",
-   "priority": true,
-   "source": "Mous",
-   "sizes": [],
-   "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
-   "foundAt": "2026-11-25T12:57:58.127395+00:00",
-   "postedAt": "2026-11-25T12:57:58.127395+00:00",
-   "fromCatalog": true
-  },
-  {
-   "id": "sh-www.mous.co-7338045112378",
-   "title": "N/A Limitless Phone Case - Silver Pearl",
-   "brand": "N/A",
-   "store": "Mous",
-   "url": "https://www.mous.co/products/limitless-magsafe-compatible-phone-case-silver-pearl",
-   "post": "https://www.mous.co/products/limitless-magsafe-compatible-phone-case-silver-pearl",
-   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i17_Pro_Product_Gallery_Silver_Pearl_Collection_Page_Silver.jpg?v=1765463375&width=480",
-   "price": 29.99,
-   "was": 69.99,
-   "pct": 57,
-   "tier": "good",
-   "cat": "accessories",
-   "priority": true,
-   "source": "Mous",
-   "sizes": [],
-   "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-25T12:57:58.127395+00:00",
    "postedAt": "2026-11-25T12:57:58.127395+00:00",
    "fromCatalog": true
@@ -6021,29 +6989,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
-   "foundAt": "2026-11-25T12:57:58.127395+00:00",
-   "postedAt": "2026-11-25T12:57:58.127395+00:00",
-   "fromCatalog": true
-  },
-  {
-   "id": "sh-www.mous.co-7321690865722",
-   "title": "N/A Super Thin Phone Case - Warm Taupe",
-   "brand": "N/A",
-   "store": "Mous",
-   "url": "https://www.mous.co/products/super-thin-pixel-fold-phone-case-warm_taupe",
-   "post": "https://www.mous.co/products/super-thin-pixel-fold-phone-case-warm_taupe",
-   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/Pixel9FoldSuperThinMushroomFolded.jpg?v=1723463300&width=480",
-   "price": 17.99,
-   "was": 34.99,
-   "pct": 49,
-   "tier": "good",
-   "cat": "accessories",
-   "priority": true,
-   "source": "Mous",
-   "sizes": [],
-   "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-25T12:57:58.127395+00:00",
    "postedAt": "2026-11-25T12:57:58.127395+00:00",
    "fromCatalog": true
@@ -6065,73 +7011,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
-   "foundAt": "2026-11-25T12:57:58.127395+00:00",
-   "postedAt": "2026-11-25T12:57:58.127395+00:00",
-   "fromCatalog": true
-  },
-  {
-   "id": "sh-www.mous.co-6621251993658",
-   "title": "N/A iPad Case",
-   "brand": "N/A",
-   "store": "Mous",
-   "url": "https://www.mous.co/products/ipad-case",
-   "post": "https://www.mous.co/products/ipad-case",
-   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/products/iPad10.2_Case_4x4_Front_4aa13a2a-3968-427e-a8c8-d054e4a57abf.jpg?v=1765301489&width=480",
-   "price": 35.99,
-   "was": 79.99,
-   "pct": 55,
-   "tier": "good",
-   "cat": "accessories",
-   "priority": true,
-   "source": "Mous",
-   "sizes": [],
-   "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
-   "foundAt": "2026-11-25T12:57:58.127395+00:00",
-   "postedAt": "2026-11-25T12:57:58.127395+00:00",
-   "fromCatalog": true
-  },
-  {
-   "id": "sh-www.mous.co-6621252157498",
-   "title": "N/A iPad Pro Case",
-   "brand": "N/A",
-   "store": "Mous",
-   "url": "https://www.mous.co/products/ipad-pro-case",
-   "post": "https://www.mous.co/products/ipad-pro-case",
-   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/products/iPad11_12__Case_4x4_Front_0c203b20-0a2f-4011-8502-01c48cab7940.jpg?v=1627983622&width=480",
-   "price": 40.99,
-   "was": 99.99,
-   "pct": 59,
-   "tier": "good",
-   "cat": "accessories",
-   "priority": true,
-   "source": "Mous",
-   "sizes": [],
-   "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
-   "foundAt": "2026-11-25T12:57:58.127395+00:00",
-   "postedAt": "2026-11-25T12:57:58.127395+00:00",
-   "fromCatalog": true
-  },
-  {
-   "id": "sh-www.mous.co-7372676497466",
-   "title": "N/A Protective Clear Phone Case with Camera Control Button - Clarity MagSafe",
-   "brand": "N/A",
-   "store": "Mous",
-   "url": "https://www.mous.co/products/clear-phone-case-clarity_3_magsafe_compatible-button",
-   "post": "https://www.mous.co/products/clear-phone-case-clarity_3_magsafe_compatible-button",
-   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i16Pro-Clarity-3-0-Perpsective-Left.jpg?v=1770214805&width=480",
-   "price": 32.99,
-   "was": 64.99,
-   "pct": 49,
-   "tier": "good",
-   "cat": "accessories",
-   "priority": true,
-   "source": "Mous",
-   "sizes": [],
-   "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-25T12:57:58.127395+00:00",
    "postedAt": "2026-11-25T12:57:58.127395+00:00",
    "fromCatalog": true
@@ -6153,7 +7033,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-25T12:57:58.127395+00:00",
    "postedAt": "2026-11-25T12:57:58.127395+00:00",
    "fromCatalog": true
@@ -6175,7 +7055,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-25T12:57:58.127395+00:00",
    "postedAt": "2026-11-25T12:57:58.127395+00:00",
    "fromCatalog": true
@@ -6197,7 +7077,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-21T07:56:52.475953+00:00",
    "postedAt": "2026-11-21T07:56:52.475953+00:00",
    "fromCatalog": true
@@ -6219,7 +7099,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-19T19:44:58.982214+00:00",
    "postedAt": "2026-11-19T19:44:58.982214+00:00",
    "fromCatalog": true
@@ -6243,7 +7123,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-19T12:22:33.826610+00:00",
    "postedAt": "2026-11-19T12:22:33.826610+00:00",
    "fromCatalog": true
@@ -6268,7 +7148,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-19T12:22:33.826610+00:00",
    "postedAt": "2026-11-19T12:22:33.826610+00:00",
    "fromCatalog": true
@@ -6293,7 +7173,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-19T12:22:33.826610+00:00",
    "postedAt": "2026-11-19T12:22:33.826610+00:00",
    "fromCatalog": true
@@ -6318,7 +7198,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-19T12:22:33.826610+00:00",
    "postedAt": "2026-11-19T12:22:33.826610+00:00",
    "fromCatalog": true
@@ -6342,7 +7222,7 @@
     "OS"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-19T12:22:33.826610+00:00",
    "postedAt": "2026-11-19T12:22:33.826610+00:00",
    "fromCatalog": true
@@ -6366,7 +7246,7 @@
     "OS"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-19T12:22:33.826610+00:00",
    "postedAt": "2026-11-19T12:22:33.826610+00:00",
    "fromCatalog": true
@@ -6390,7 +7270,7 @@
     "OS"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-19T12:22:33.826610+00:00",
    "postedAt": "2026-11-19T12:22:33.826610+00:00",
    "fromCatalog": true
@@ -6415,7 +7295,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-19T12:22:33.826610+00:00",
    "postedAt": "2026-11-19T12:22:33.826610+00:00",
    "fromCatalog": true
@@ -6440,7 +7320,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-19T12:22:33.826610+00:00",
    "postedAt": "2026-11-19T12:22:33.826610+00:00",
    "fromCatalog": true
@@ -6464,7 +7344,7 @@
     "S"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-19T12:22:33.826610+00:00",
    "postedAt": "2026-11-19T12:22:33.826610+00:00",
    "fromCatalog": true
@@ -6489,7 +7369,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-19T12:22:33.826610+00:00",
    "postedAt": "2026-11-19T12:22:33.826610+00:00",
    "fromCatalog": true
@@ -6514,7 +7394,7 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-19T12:22:33.826610+00:00",
    "postedAt": "2026-11-19T12:22:33.826610+00:00",
    "fromCatalog": true
@@ -6539,31 +7419,9 @@
     "M"
    ],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-19T12:22:33.826610+00:00",
    "postedAt": "2026-11-19T12:22:33.826610+00:00",
-   "fromCatalog": true
-  },
-  {
-   "id": "sh-www.mous.co-7445507506234",
-   "title": "N/A Ceramic Screen Protector",
-   "brand": "N/A",
-   "store": "Mous",
-   "url": "https://www.mous.co/products/ceramic-screen-protector",
-   "post": "https://www.mous.co/products/ceramic-screen-protector",
-   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/PDP_Product_Card_Asset_Ceramic_1ae92568-a497-48a5-8364-3b172765e48b.png?v=1772042618&width=480",
-   "price": 29.99,
-   "was": 50.0,
-   "pct": 40,
-   "tier": "good",
-   "cat": "accessories",
-   "priority": true,
-   "source": "Mous",
-   "sizes": [],
-   "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
-   "foundAt": "2026-11-18T16:39:47.181405+00:00",
-   "postedAt": "2026-11-18T16:39:47.181405+00:00",
    "fromCatalog": true
   },
   {
@@ -6583,7 +7441,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -6605,7 +7463,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -6627,7 +7485,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -6649,7 +7507,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -6671,7 +7529,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -6693,7 +7551,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -6715,7 +7573,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -6737,7 +7595,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -6759,7 +7617,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -6781,7 +7639,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -6803,7 +7661,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -6825,7 +7683,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -6847,7 +7705,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -6869,7 +7727,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -6891,7 +7749,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -6913,7 +7771,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -6935,7 +7793,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -6957,7 +7815,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -6979,7 +7837,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -7001,7 +7859,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -7023,7 +7881,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -7045,7 +7903,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-16T17:47:39.952654+00:00",
    "postedAt": "2026-11-16T17:47:39.952654+00:00",
    "fromCatalog": true
@@ -7067,7 +7925,7 @@
    "source": "Our Place",
    "sizes": [],
    "returns": "100 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -7089,7 +7947,7 @@
    "source": "Our Place",
    "sizes": [],
    "returns": "100 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -7111,7 +7969,7 @@
    "source": "Our Place",
    "sizes": [],
    "returns": "100 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -7133,7 +7991,7 @@
    "source": "Our Place",
    "sizes": [],
    "returns": "100 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -7155,7 +8013,7 @@
    "source": "Our Place",
    "sizes": [],
    "returns": "100 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -7177,7 +8035,7 @@
    "source": "Our Place",
    "sizes": [],
    "returns": "100 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -7199,7 +8057,7 @@
    "source": "Our Place",
    "sizes": [],
    "returns": "100 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -7221,7 +8079,7 @@
    "source": "Our Place",
    "sizes": [],
    "returns": "100 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -7243,7 +8101,7 @@
    "source": "Our Place",
    "sizes": [],
    "returns": "100 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -7265,7 +8123,7 @@
    "source": "Our Place",
    "sizes": [],
    "returns": "100 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -7287,7 +8145,7 @@
    "source": "Our Place",
    "sizes": [],
    "returns": "100 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -7309,7 +8167,7 @@
    "source": "Our Place",
    "sizes": [],
    "returns": "100 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -7331,7 +8189,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -7353,7 +8211,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -7375,7 +8233,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -7397,7 +8255,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -7419,7 +8277,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -7441,7 +8299,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -7463,7 +8321,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -7485,29 +8343,7 @@
    "source": "Wyze",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
-   "foundAt": "2026-11-13T09:53:03.534782+00:00",
-   "postedAt": "2026-11-13T09:53:03.534782+00:00",
-   "fromCatalog": true
-  },
-  {
-   "id": "sh-www.mous.co-2514525519930",
-   "title": "N/A Tempered Glass Screen Protector (2 Pack)",
-   "brand": "N/A",
-   "store": "Mous",
-   "url": "https://www.mous.co/products/tempered-glass-screen-protector",
-   "post": "https://www.mous.co/products/tempered-glass-screen-protector",
-   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/PDP-Product-Card-Asset-Glass.png?v=1772042593&width=480",
-   "price": 10.99,
-   "was": 44.99,
-   "pct": 76,
-   "tier": "fire",
-   "cat": "accessories",
-   "priority": true,
-   "source": "Mous",
-   "sizes": [],
-   "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -7529,7 +8365,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -7551,7 +8387,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -7573,7 +8409,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -7595,51 +8431,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
-   "foundAt": "2026-11-13T09:53:03.534782+00:00",
-   "postedAt": "2026-11-13T09:53:03.534782+00:00",
-   "fromCatalog": true
-  },
-  {
-   "id": "sh-www.mous.co-6729431089210",
-   "title": "N/A IntraLock\u00ae Phone Case - Black",
-   "brand": "N/A",
-   "store": "Mous",
-   "url": "https://www.mous.co/products/magsafe-compatible-intralock-phone-case-intralock",
-   "post": "https://www.mous.co/products/magsafe-compatible-intralock-phone-case-intralock",
-   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i17_Pro_Product_Gallery_IntraLock_Collection_Page_Silver.jpg?v=1765463154&width=480",
-   "price": 19.99,
-   "was": 59.99,
-   "pct": 67,
-   "tier": "fire",
-   "cat": "accessories",
-   "priority": true,
-   "source": "Mous",
-   "sizes": [],
-   "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
-   "foundAt": "2026-11-13T09:53:03.534782+00:00",
-   "postedAt": "2026-11-13T09:53:03.534782+00:00",
-   "fromCatalog": true
-  },
-  {
-   "id": "sh-www.mous.co-7009330298938",
-   "title": "N/A Protective Sleeve With Handle",
-   "brand": "N/A",
-   "store": "Mous",
-   "url": "https://www.mous.co/products/macbook-pro-sleeve-with-handle",
-   "post": "https://www.mous.co/products/macbook-pro-sleeve-with-handle",
-   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/products/1080x1080_MacbookSleeve16_Front.jpg?v=1765301509&width=480",
-   "price": 74.99,
-   "was": 109.99,
-   "pct": 32,
-   "tier": "good",
-   "cat": "accessories",
-   "priority": true,
-   "source": "Mous",
-   "sizes": [],
-   "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -7661,205 +8453,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
-   "foundAt": "2026-11-13T09:53:03.534782+00:00",
-   "postedAt": "2026-11-13T09:53:03.534782+00:00",
-   "fromCatalog": true
-  },
-  {
-   "id": "sh-www.mous.co-7321690669114",
-   "title": "N/A Super Thin Phone Case - Blush Pink",
-   "brand": "N/A",
-   "store": "Mous",
-   "url": "https://www.mous.co/products/super-thin-pixel-magsafe-compatible-phone-case-blush_pink",
-   "post": "https://www.mous.co/products/super-thin-pixel-magsafe-compatible-phone-case-blush_pink",
-   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/Pixel9ProSuperThinIrisPerspective.jpg?v=1723463282&width=480",
-   "price": 19.99,
-   "was": 39.99,
-   "pct": 50,
-   "tier": "good",
-   "cat": "accessories",
-   "priority": true,
-   "source": "Mous",
-   "sizes": [],
-   "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
-   "foundAt": "2026-11-13T09:53:03.534782+00:00",
-   "postedAt": "2026-11-13T09:53:03.534782+00:00",
-   "fromCatalog": true
-  },
-  {
-   "id": "sh-www.mous.co-7321690767418",
-   "title": "N/A Super Thin Phone Case - Mint Green",
-   "brand": "N/A",
-   "store": "Mous",
-   "url": "https://www.mous.co/products/super-thin-pixel-magsafe-compatible-phone-case-mint_green",
-   "post": "https://www.mous.co/products/super-thin-pixel-magsafe-compatible-phone-case-mint_green",
-   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/Pixel9ProSuperThinSagePerspective.jpg?v=1723463292&width=480",
-   "price": 19.99,
-   "was": 39.99,
-   "pct": 50,
-   "tier": "good",
-   "cat": "accessories",
-   "priority": true,
-   "source": "Mous",
-   "sizes": [],
-   "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
-   "foundAt": "2026-11-13T09:53:03.534782+00:00",
-   "postedAt": "2026-11-13T09:53:03.534782+00:00",
-   "fromCatalog": true
-  },
-  {
-   "id": "sh-www.mous.co-7338045374522",
-   "title": "N/A Limitless Phone Case - Speckled Fabric",
-   "brand": "N/A",
-   "store": "Mous",
-   "url": "https://www.mous.co/products/limitless-magnetic-compatible-phone-case-speckled-fabric",
-   "post": "https://www.mous.co/products/limitless-magnetic-compatible-phone-case-speckled-fabric",
-   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i18_Limitless_PDP_Thumbnail_Speckle.jpg?v=1788973441&width=480",
-   "price": 26.99,
-   "was": 74.99,
-   "pct": 64,
-   "tier": "fire",
-   "cat": "accessories",
-   "priority": true,
-   "source": "Mous",
-   "sizes": [],
-   "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
-   "foundAt": "2026-11-13T09:53:03.534782+00:00",
-   "postedAt": "2026-11-13T09:53:03.534782+00:00",
-   "fromCatalog": true
-  },
-  {
-   "id": "sh-www.mous.co-7338045767738",
-   "title": "N/A Limitless Phone Case - Walnut",
-   "brand": "N/A",
-   "store": "Mous",
-   "url": "https://www.mous.co/products/limitless-magnetic-compatible-phone-case-walnut",
-   "post": "https://www.mous.co/products/limitless-magnetic-compatible-phone-case-walnut",
-   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i18_Limitless_PDP_Thumbnail_Walnut.jpg?v=1788973473&width=480",
-   "price": 29.99,
-   "was": 84.99,
-   "pct": 65,
-   "tier": "fire",
-   "cat": "accessories",
-   "priority": true,
-   "source": "Mous",
-   "sizes": [],
-   "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
-   "foundAt": "2026-11-13T09:53:03.534782+00:00",
-   "postedAt": "2026-11-13T09:53:03.534782+00:00",
-   "fromCatalog": true
-  },
-  {
-   "id": "sh-www.mous.co-7338045931578",
-   "title": "N/A Super Thin Phone Case - Stone",
-   "brand": "N/A",
-   "store": "Mous",
-   "url": "https://www.mous.co/products/super-thin-2-magsafe-compatible-phone-case-stone",
-   "post": "https://www.mous.co/products/super-thin-2-magsafe-compatible-phone-case-stone",
-   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i18_Super_Thin_PDP_Thumbnail_Dark_Stone.jpg?v=1788973433&width=480",
-   "price": 17.99,
-   "was": 39.99,
-   "pct": 55,
-   "tier": "good",
-   "cat": "accessories",
-   "priority": true,
-   "source": "Mous",
-   "sizes": [],
-   "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
-   "foundAt": "2026-11-13T09:53:03.534782+00:00",
-   "postedAt": "2026-11-13T09:53:03.534782+00:00",
-   "fromCatalog": true
-  },
-  {
-   "id": "sh-www.mous.co-7445104525370",
-   "title": "N/A Screen Protector",
-   "brand": "N/A",
-   "store": "Mous",
-   "url": "https://www.mous.co/products/screen-protector",
-   "post": "https://www.mous.co/products/screen-protector",
-   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/PDP_Product_Card_Asset_Glass.png?v=1763716486&width=480",
-   "price": 12.99,
-   "was": 49.99,
-   "pct": 74,
-   "tier": "fire",
-   "cat": "accessories",
-   "priority": true,
-   "source": "Mous",
-   "sizes": [],
-   "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
-   "foundAt": "2026-11-13T09:53:03.534782+00:00",
-   "postedAt": "2026-11-13T09:53:03.534782+00:00",
-   "fromCatalog": true
-  },
-  {
-   "id": "sh-www.mous.co-7338046029882",
-   "title": "N/A Super Thin Phone Case - Clear Magsafe",
-   "brand": "N/A",
-   "store": "Mous",
-   "url": "https://www.mous.co/products/super-thin_magsafe_phone_case-clear",
-   "post": "https://www.mous.co/products/super-thin_magsafe_phone_case-clear",
-   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i17_Air_Product_Gallery_Superthin_MS_Clear_Collection_Page.jpg?v=1765816223&width=480",
-   "price": 19.99,
-   "was": 44.99,
-   "pct": 56,
-   "tier": "good",
-   "cat": "accessories",
-   "priority": true,
-   "source": "Mous",
-   "sizes": [],
-   "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
-   "foundAt": "2026-11-13T09:53:03.534782+00:00",
-   "postedAt": "2026-11-13T09:53:03.534782+00:00",
-   "fromCatalog": true
-  },
-  {
-   "id": "sh-www.mous.co-7338045898810",
-   "title": "N/A Super Thin Phone Case - Marine",
-   "brand": "N/A",
-   "store": "Mous",
-   "url": "https://www.mous.co/products/super-thin-2-magsafe-compatible-phone-case-marine",
-   "post": "https://www.mous.co/products/super-thin-2-magsafe-compatible-phone-case-marine",
-   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i16Pro-SuperThin-Navy-Perspective-Left.jpg?v=1765463515&width=480",
-   "price": 19.99,
-   "was": 39.99,
-   "pct": 50,
-   "tier": "good",
-   "cat": "accessories",
-   "priority": true,
-   "source": "Mous",
-   "sizes": [],
-   "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
-   "foundAt": "2026-11-13T09:53:03.534782+00:00",
-   "postedAt": "2026-11-13T09:53:03.534782+00:00",
-   "fromCatalog": true
-  },
-  {
-   "id": "sh-www.mous.co-6587573698618",
-   "title": "N/A Car Vent Mount",
-   "brand": "N/A",
-   "store": "Mous",
-   "url": "https://www.mous.co/products/magsafe-compatible-car-vent-mount",
-   "post": "https://www.mous.co/products/magsafe-compatible-car-vent-mount",
-   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/LIZZYVentPCPAsset.jpg?v=1781190702&width=480",
-   "price": 25.99,
-   "was": 39.99,
-   "pct": 35,
-   "tier": "good",
-   "cat": "accessories",
-   "priority": true,
-   "source": "Mous",
-   "sizes": [],
-   "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -7881,73 +8475,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
-   "foundAt": "2026-11-13T09:53:03.534782+00:00",
-   "postedAt": "2026-11-13T09:53:03.534782+00:00",
-   "fromCatalog": true
-  },
-  {
-   "id": "sh-www.mous.co-7361972994106",
-   "title": "N/A Sage Universal Sleeve",
-   "brand": "N/A",
-   "store": "Mous",
-   "url": "https://www.mous.co/products/universal-laptop-sleeve-sage",
-   "post": "https://www.mous.co/products/universal-laptop-sleeve-sage",
-   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/LEMMY_UniversalLaptopSleeve_Sage_Large_2000x2000_SleeveFront_dd641d66-d92d-4ab8-821c-975763342883.jpg?v=1732015030&width=480",
-   "price": 32.99,
-   "was": 54.99,
-   "pct": 40,
-   "tier": "good",
-   "cat": "accessories",
-   "priority": true,
-   "source": "Mous",
-   "sizes": [],
-   "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
-   "foundAt": "2026-11-13T09:53:03.534782+00:00",
-   "postedAt": "2026-11-13T09:53:03.534782+00:00",
-   "fromCatalog": true
-  },
-  {
-   "id": "sh-www.mous.co-7361973026874",
-   "title": "N/A Marine Universal Sleeve",
-   "brand": "N/A",
-   "store": "Mous",
-   "url": "https://www.mous.co/products/universal-laptop-sleeve-marine",
-   "post": "https://www.mous.co/products/universal-laptop-sleeve-marine",
-   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/LEMMY_UniversalLaptopSleeve_Marine_Large_2000x2000_SleeveFront_01f1a960-6188-48da-a0b7-73ca59a89cc8.jpg?v=1732015030&width=480",
-   "price": 37.99,
-   "was": 54.99,
-   "pct": 31,
-   "tier": "good",
-   "cat": "accessories",
-   "priority": true,
-   "source": "Mous",
-   "sizes": [],
-   "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
-   "foundAt": "2026-11-13T09:53:03.534782+00:00",
-   "postedAt": "2026-11-13T09:53:03.534782+00:00",
-   "fromCatalog": true
-  },
-  {
-   "id": "sh-www.mous.co-7437020004410",
-   "title": "N/A Super Thin Phone Case - Grey Tint",
-   "brand": "N/A",
-   "store": "Mous",
-   "url": "https://www.mous.co/products/super-thin-lightweight-phone-case-grey-tint",
-   "post": "https://www.mous.co/products/super-thin-lightweight-phone-case-grey-tint",
-   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/G25_Pixel_Pro_CASPA_Grey.jpg?v=1755523390&width=480",
-   "price": 23.99,
-   "was": 39.99,
-   "pct": 40,
-   "tier": "good",
-   "cat": "accessories",
-   "priority": true,
-   "source": "Mous",
-   "sizes": [],
-   "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -7969,29 +8497,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
-   "foundAt": "2026-11-13T09:53:03.534782+00:00",
-   "postedAt": "2026-11-13T09:53:03.534782+00:00",
-   "fromCatalog": true
-  },
-  {
-   "id": "sh-www.mous.co-7445104132154",
-   "title": "N/A Limitless Phone Case - Sage",
-   "brand": "N/A",
-   "store": "Mous",
-   "url": "https://www.mous.co/products/limitless-protective-phone-case-sage",
-   "post": "https://www.mous.co/products/limitless-protective-phone-case-sage",
-   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i18_Limitless_PDP_Thumbnail_Sage.jpg?v=1788973457&width=480",
-   "price": 27.99,
-   "was": 69.99,
-   "pct": 60,
-   "tier": "fire",
-   "cat": "accessories",
-   "priority": true,
-   "source": "Mous",
-   "sizes": [],
-   "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -8005,7 +8511,7 @@
    "post": "https://www.mous.co/products/privacy-screen-protector",
    "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/PDPProductCardAssetPrivacy_695db089-f7ca-47fa-be96-0f7afd1d6b0d.png?v=1757438400&width=480",
    "price": 27.99,
-   "was": 40.0,
+   "was": 39.99,
    "pct": 30,
    "tier": "good",
    "cat": "accessories",
@@ -8013,29 +8519,7 @@
    "source": "Mous",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
-   "foundAt": "2026-11-13T09:53:03.534782+00:00",
-   "postedAt": "2026-11-13T09:53:03.534782+00:00",
-   "fromCatalog": true
-  },
-  {
-   "id": "sh-www.mous.co-7445507440698",
-   "title": "N/A Blue Light Screen Protector (2 Pack)",
-   "brand": "N/A",
-   "store": "Mous",
-   "url": "https://www.mous.co/products/blue-light-screen-protector",
-   "post": "https://www.mous.co/products/blue-light-screen-protector",
-   "img": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/PDPProductCardAssetBlueLight_1a33ea3f-338a-4676-a4bc-4d9c100c818e.png?v=1757438398&width=480",
-   "price": 23.99,
-   "was": 40.0,
-   "pct": 40,
-   "tier": "good",
-   "cat": "accessories",
-   "priority": true,
-   "source": "Mous",
-   "sizes": [],
-   "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -8057,7 +8541,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -8079,7 +8563,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -8101,7 +8585,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -8123,7 +8607,7 @@
    "source": "Stanley",
    "sizes": [],
    "returns": "30 days",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T09:53:03.534782+00:00",
    "postedAt": "2026-11-13T09:53:03.534782+00:00",
    "fromCatalog": true
@@ -8147,7 +8631,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T08:58:07.032846+00:00",
    "postedAt": "2026-11-13T08:58:07.032846+00:00",
    "fromCatalog": true
@@ -8172,7 +8656,7 @@
     "M"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T08:58:07.032846+00:00",
    "postedAt": "2026-11-13T08:58:07.032846+00:00",
    "fromCatalog": true
@@ -8196,7 +8680,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T08:58:07.032846+00:00",
    "postedAt": "2026-11-13T08:58:07.032846+00:00",
    "fromCatalog": true
@@ -8220,7 +8704,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T08:58:07.032846+00:00",
    "postedAt": "2026-11-13T08:58:07.032846+00:00",
    "fromCatalog": true
@@ -8244,7 +8728,7 @@
     "OS"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T08:58:07.032846+00:00",
    "postedAt": "2026-11-13T08:58:07.032846+00:00",
    "fromCatalog": true
@@ -8268,7 +8752,7 @@
     "11"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T08:58:07.032846+00:00",
    "postedAt": "2026-11-13T08:58:07.032846+00:00",
    "fromCatalog": true
@@ -8292,7 +8776,7 @@
     "11"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T08:58:07.032846+00:00",
    "postedAt": "2026-11-13T08:58:07.032846+00:00",
    "fromCatalog": true
@@ -8316,7 +8800,7 @@
     "11"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T08:58:07.032846+00:00",
    "postedAt": "2026-11-13T08:58:07.032846+00:00",
    "fromCatalog": true
@@ -8340,7 +8824,7 @@
     "S"
    ],
    "returns": "14 days (no limited releases)",
-   "verified": "2026-12-25T00:03:21.159631+00:00",
+   "verified": "2026-12-25T05:49:50.208181+00:00",
    "foundAt": "2026-11-13T08:58:07.032846+00:00",
    "postedAt": "2026-11-13T08:58:07.032846+00:00",
    "fromCatalog": true
